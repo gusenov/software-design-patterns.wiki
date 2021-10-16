@@ -1,0 +1,80 @@
+- [martinfowler.com](https://martinfowler.com/)
+   - [CQRS](https://martinfowler.com/bliki/CQRS.html)
+- [Design Patterns & Refactoring](https://sourcemaking.com/)
+- [Refactoring and Design Patterns](https://refactoring.guru/)
+- [Паттерны проектирования в C# и .NET](https://metanit.com/sharp/patterns/)
+- [Хабр / Архитектура для начинающих или почему не нужно вставлять флажок в человека-меча](https://habr.com/ru/post/493480/)
+- [Iterators, composites and visitors - Architecture tutorial - developer Fusion](https://www.developerfusion.com/article/84939/iterators-composites-and-visitors/)
+- [Visitor pattern - Wikiwand](https://www.wikiwand.com/en/Visitor_pattern)
+- [Пример для видео "Фабричный Метод" от ExtremeCode](https://github.com/nickolasKrayn/FactoryMethodLesson)
+- [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition: FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes.](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition)
+- [Ответы на вопросы на собеседование Design patterns](https://jsehelper.blogspot.com/2016/01/design-patterns.html)
+- [Справочник «Паттерны проектирования»](http://design-pattern-ru.github.io)
+
+# SOLID
+
+- [SOLID Principles](https://www.syncfusion.com/succinctly-free-ebooks/solidprinciplessuccinctly)
+
+# IoC, DI
+
+- [Модульный дизайн или «что такое DIP, SRP, IoC, DI и т.п.»](http://www.skipy.ru/architecture/module_design.html)
+- [What is Dependency Injection?](https://boost-ext.github.io/di/)
+- [IoC Tutorial](https://www.tutorialsteacher.com/ioc)
+- [Dependency injection by managing the creation of components and their dependencies in the right order](https://github.com/ybainier/Hypodermic/wiki/Getting-started)
+- [Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html)
+
+# MVVM
+
+- [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
+- [Tutorialspoint / MVVM Tutorial](https://www.tutorialspoint.com/mvvm/index.htm)
+
+# C++
+
+- [API Design for C++](https://apibook.com/blog/)
+- [C++ Patterns](https://cpppatterns.com/)
+
+# Android
+
+- [A collection of samples to discuss and showcase different architectural tools and patterns for Android apps](https://github.com/android/architecture-samples)
+
+# Wikipedia
+
+- [GRASP (object-oriented design)](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design))
+- [Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern)
+- [Приёмы объектно-ориентированного проектирования. Паттерны проектирования](https://ru.wikipedia.org/wiki/Design_Patterns)
+
+# Game
+
+- [Game Programming Patterns](https://gameprogrammingpatterns.com/contents.html)
+
+# Microservices
+
+- [A pattern language for microservices](https://microservices.io/patterns/index.html)
+
+# Java
+
+- [Design patterns implemented in Java](https://github.com/iluwatar/java-design-patterns)
+- [Tutorialspoint / Design Patterns in Java Tutorial](https://www.tutorialspoint.com/design_pattern/index.htm)
+
+# J2EE
+
+- [Шаблоны J2EE](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B_J2EE)
+- [Core J2EE Patterns](http://www.corej2eepatterns.com/index.htm)
+
+# Microsoft
+
+- [Microsoft Docs](https://docs.microsoft.com/en-us/)
+   - [.NET](https://docs.microsoft.com/en-us/dotnet/)
+      - [.NET application architecture](https://docs.microsoft.com/en-us/dotnet/architecture/)
+         - [.NET microservices - Architecture e-book](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/)
+            - [Tackling Business Complexity in a Microservice with DDD and CQRS Patterns](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/)
+               - [Designing the infrastructure persistence layer](https://docs.microsoft.com/en-us/dotnet/architecture/microservices/microservice-ddd-cqrs-patterns/infrastructure-persistence-layer-design)
+   - [Azure](https://docs.microsoft.com/en-us/azure/?product=featured)
+      - [Azure Architecture Center](https://docs.microsoft.com/en-us/azure/architecture/)
+         - [Cloud design patterns](https://docs.microsoft.com/en-us/azure/architecture/patterns/)
+            - [What is the CQRS pattern?](https://docs.microsoft.com/en-us/azure/architecture/patterns/cqrs)
+
+# Collections
+
+- [Архитектура программного обеспечения](https://vk.com/software_architecture)
+- [Шаблоны проектирования](https://vk.com/design_pattern)
