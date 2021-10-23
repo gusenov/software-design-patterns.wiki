@@ -1,5 +1,6 @@
 - [martinfowler.com](https://martinfowler.com/)
    - [CQRS](https://martinfowler.com/bliki/CQRS.html)
+   - [GUI Architectures](https://martinfowler.com/eaaDev/uiArchs.html)
 - [Design Patterns & Refactoring](https://sourcemaking.com/)
 - [Refactoring and Design Patterns](https://refactoring.guru/)
 - [Паттерны проектирования в C# и .NET](https://metanit.com/sharp/patterns/)
