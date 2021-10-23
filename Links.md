@@ -11,6 +11,7 @@
 - [EnterpriseQualityCoding/FizzBuzzEnterpriseEdition: FizzBuzz Enterprise Edition is a no-nonsense implementation of FizzBuzz made by serious businessmen for serious business purposes.](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition)
 - [Ответы на вопросы на собеседование Design patterns](https://jsehelper.blogspot.com/2016/01/design-patterns.html)
 - [Справочник «Паттерны проектирования»](http://design-pattern-ru.github.io)
+- [mkobuolys/flutter-design-patterns: Flutter Design Patterns mobile application](https://github.com/mkobuolys/flutter-design-patterns)
 
 # SOLID
 
