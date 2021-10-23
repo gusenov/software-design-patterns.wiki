@@ -13,6 +13,10 @@
 - [Справочник «Паттерны проектирования»](http://design-pattern-ru.github.io)
 - [mkobuolys/flutter-design-patterns: Flutter Design Patterns mobile application](https://github.com/mkobuolys/flutter-design-patterns)
 
+# Idioms
+
+- [MAKE STH UP AS YOU GO ALONG](https://dictionary.cambridge.org/dictionary/english/make-sth-up-as-you-go-along)
+
 # SOLID
 
 - [SOLID Principles](https://www.syncfusion.com/succinctly-free-ebooks/solidprinciplessuccinctly)
