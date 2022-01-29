@@ -1,6 +1,7 @@
 - [martinfowler.com](https://martinfowler.com/)
    - [CQRS](https://martinfowler.com/bliki/CQRS.html)
    - [GUI Architectures](https://martinfowler.com/eaaDev/uiArchs.html)
+   - [Mocks Aren't Stubs](https://www.martinfowler.com/articles/mocksArentStubs.html)
 - [Design Patterns & Refactoring](https://sourcemaking.com/)
 - [Refactoring and Design Patterns](https://refactoring.guru/)
 - [Паттерны проектирования в C# и .NET](https://metanit.com/sharp/patterns/)
@@ -12,6 +13,15 @@
 - [Ответы на вопросы на собеседование Design patterns](https://jsehelper.blogspot.com/2016/01/design-patterns.html)
 - [Справочник «Паттерны проектирования»](http://design-pattern-ru.github.io)
 - [mkobuolys/flutter-design-patterns: Flutter Design Patterns mobile application](https://github.com/mkobuolys/flutter-design-patterns)
+- [XUnit Test Patterns](http://xunitpatterns.com/)
+- [Hyrum's Law](https://www.hyrumslaw.com/)
+
+# Books
+
+- **Design Patterns in .NET Core 3. Reusable Approaches in C# and F# for Object-Oriented Software Design** by *Dmitri Nesteruk*
+- **Software Architecture Patterns. Understanding Common Architecture Patterns and When to Use Them** by *Mark Richards*
+- **Architecture Patterns with Python. Enabling Test-Driven Development, Domain-Driven Design, and Event-Driven Microservices** by *Harry Percival and Bob Gregory*
+- **Software Architecture Patterns for Serverless Systems. Architecting for innovation with events, autonomous services, and micro frontends** by *John Gilbert*
 
 # Idioms
 
