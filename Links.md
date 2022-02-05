@@ -53,6 +53,11 @@
 
 - [A collection of samples to discuss and showcase different architectural tools and patterns for Android apps](https://github.com/android/architecture-samples)
 
+# Web
+
+- [Learning Patterns, бесплатная книга о дизайн-паттернах для фронтенд-разработки: от паттернов программирования вроде синглтонов до специфичных для фронтенда паттернов вроде виртуального скролла](https://www.patterns.dev/)
+
+
 # Wikipedia
 
 - [GRASP (object-oriented design)](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design))
