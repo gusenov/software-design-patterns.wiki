@@ -48,6 +48,7 @@
 
 - [API Design for C++](https://apibook.com/blog/)
 - [C++ Patterns](https://cpppatterns.com/)
+- [cpp-design-patterns.readthedocs.io](https://cpp-design-patterns.readthedocs.io/en/latest/)
 
 # Android
 
