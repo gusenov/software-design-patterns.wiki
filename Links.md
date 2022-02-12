@@ -5,7 +5,9 @@
 - [Design Patterns & Refactoring](https://sourcemaking.com/)
 - [Refactoring and Design Patterns](https://refactoring.guru/)
 - [Паттерны проектирования в C# и .NET](https://metanit.com/sharp/patterns/)
-- [Хабр / Архитектура для начинающих или почему не нужно вставлять флажок в человека-меча](https://habr.com/ru/post/493480/)
+- Хабр
+   - [Архитектура для начинающих или почему не нужно вставлять флажок в человека-меча](https://habr.com/ru/post/493480/)
+   - [Фрактальная шизофрения](https://habr.com/ru/post/517078/)
 - [Iterators, composites and visitors - Architecture tutorial - developer Fusion](https://www.developerfusion.com/article/84939/iterators-composites-and-visitors/)
 - [Visitor pattern - Wikiwand](https://www.wikiwand.com/en/Visitor_pattern)
 - [Пример для видео "Фабричный Метод" от ExtremeCode](https://github.com/nickolasKrayn/FactoryMethodLesson)
