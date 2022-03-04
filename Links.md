@@ -1,7 +1,33 @@
 - [martinfowler.com](https://martinfowler.com/)
+   - [Catalog of Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaCatalog/index.html)
+      - Domain Logic Patterns
+      - Data Source Architectural Patterns
+      - Object-Relational Behavioral Patterns
+      - Object-Relational Structural Patterns
+      - Object-Relational Metadata Mapping Patterns
+      - Web Presentation Patterns
+      - Distribution Patterns
+      - Offline Concurrency Patterns
+      - Session State Patterns
+      - Base Patterns
+         - [Registry](https://martinfowler.com/eaaCatalog/registry.html)
+   - [Development of Further Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaDev/)
+      - Narratives
+         - [GUI Architectures](https://martinfowler.com/eaaDev/uiArchs.html)
+      - Temporal Patterns
+      - Events
+      - Accounting Patterns
+      - Presentation Patterns
+         - [Separated Presentation](https://martinfowler.com/eaaDev/SeparatedPresentation.html)
+      - Base Patterns
+      - Unclassified
    - [CQRS](https://martinfowler.com/bliki/CQRS.html)
-   - [GUI Architectures](https://martinfowler.com/eaaDev/uiArchs.html)
    - [Mocks Aren't Stubs](https://www.martinfowler.com/articles/mocksArentStubs.html)
+   - [Using the Rake Build Language](https://martinfowler.com/articles/rake.html)
+- [Refactoring.com](https://refactoring.com/)
+   - [Catalog of Refactorings](https://www.refactoring.com/catalog/)
+      - [Introduce Parameter Object](https://www.refactoring.com/catalog/introduceParameterObject.html)
+      - [Preserve Whole Object](https://www.refactoring.com/catalog/preserveWholeObject.html)
 - [Design Patterns & Refactoring](https://sourcemaking.com/)
 - [Refactoring and Design Patterns](https://refactoring.guru/)
 - [Паттерны проектирования в C# и .NET](https://metanit.com/sharp/patterns/)
@@ -102,3 +128,9 @@
 
 - [Архитектура программного обеспечения](https://vk.com/software_architecture)
 - [Шаблоны проектирования](https://vk.com/design_pattern)
+
+# Stack Overflow
+
+- Tagged
+   - ['design-patterns'](https://stackoverflow.com/questions/tagged/design-patterns)
+- [Design Pattern to replace a method with many parameters](https://stackoverflow.com/questions/21376055/design-pattern-to-replace-a-method-with-many-parameters)
