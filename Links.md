@@ -123,6 +123,9 @@
       - [Azure Architecture Center](https://docs.microsoft.com/en-us/azure/architecture/)
          - [Cloud design patterns](https://docs.microsoft.com/en-us/azure/architecture/patterns/)
             - [What is the CQRS pattern?](https://docs.microsoft.com/en-us/azure/architecture/patterns/cqrs)
+   - [Xamarin](https://docs.microsoft.com/en-us/xamarin/)
+      - [Xamarin.Forms](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/)
+         - [Enterprise Application Patterns using Xamarin.Forms eBook](https://docs.microsoft.com/en-us/xamarin/xamarin-forms/enterprise-application-patterns/)
 
 # Collections
 
