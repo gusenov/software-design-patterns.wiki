@@ -80,6 +80,8 @@
 
 - [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
 - [Tutorialspoint / MVVM Tutorial](https://www.tutorialspoint.com/mvvm/index.htm)
+- Microsoft Docs
+   - [Simplifying hierarchical ViewModels with collection transforms](https://docs.microsoft.com/en-us/archive/blogs/ryantrem/simplifying-hierarchical-viewmodels-with-collection-transforms)
 
 # MVU
 
