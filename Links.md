@@ -81,6 +81,11 @@
 - [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
 - [Tutorialspoint / MVVM Tutorial](https://www.tutorialspoint.com/mvvm/index.htm)
 
+# MVU
+
+- [Model-View-Update (MVU) – How Does It Work?](https://thomasbandt.com/model-view-update)
+- [Elm - Architecture](https://www.tutorialspoint.com/elm/elm_architecture.htm)
+
 # C++
 
 - [API Design for C++](https://apibook.com/blog/)
