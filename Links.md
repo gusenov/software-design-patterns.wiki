@@ -71,6 +71,11 @@
 
 - [Model-View-Controller (MVC) Explained Through Ordering Drinks At The Bar](https://www.freecodecamp.org/news/model-view-controller-mvc-explained-through-ordering-drinks-at-the-bar-efcba6255053/)
 
+# MVP
+
+- Wikipedia
+   - [Model–view–presenter](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter)
+
 # MVVM
 
 - [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
