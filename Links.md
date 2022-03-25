@@ -43,6 +43,7 @@
 - [mkobuolys/flutter-design-patterns: Flutter Design Patterns mobile application](https://github.com/mkobuolys/flutter-design-patterns)
 - [XUnit Test Patterns](http://xunitpatterns.com/)
 - [Hyrum's Law](https://www.hyrumslaw.com/)
+- [Qt 6.2 / Qt Widgets / Model/View Programming](https://doc.qt.io/qt-6/model-view-programming.html)
 
 # Books
 
