@@ -46,6 +46,7 @@
 
 # Books
 
+- **[PATTERNS OF SOFTWARE CONSTRUCTION. HOW TO PREDICTABLY BUILD RESULTS](https://link.springer.com/book/10.1007/978-1-4842-7936-6#about)** by *Stephen Rylander* - 145 pages
 - **Design Patterns in .NET Core 3. Reusable Approaches in C# and F# for Object-Oriented Software Design** by *Dmitri Nesteruk*
 - **Software Architecture Patterns. Understanding Common Architecture Patterns and When to Use Them** by *Mark Richards*
 - **Architecture Patterns with Python. Enabling Test-Driven Development, Domain-Driven Design, and Event-Driven Microservices** by *Harry Percival and Bob Gregory*
