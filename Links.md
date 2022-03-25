@@ -67,6 +67,10 @@
 - [Dependency injection by managing the creation of components and their dependencies in the right order](https://github.com/ybainier/Hypodermic/wiki/Getting-started)
 - [Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html)
 
+# MVC
+
+- [Model-View-Controller (MVC) Explained Through Ordering Drinks At The Bar](https://www.freecodecamp.org/news/model-view-controller-mvc-explained-through-ordering-drinks-at-the-bar-efcba6255053/)
+
 # MVVM
 
 - [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
