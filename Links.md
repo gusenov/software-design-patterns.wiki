@@ -51,6 +51,7 @@
 - **Software Architecture Patterns. Understanding Common Architecture Patterns and When to Use Them** by *Mark Richards*
 - **Architecture Patterns with Python. Enabling Test-Driven Development, Domain-Driven Design, and Event-Driven Microservices** by *Harry Percival and Bob Gregory*
 - **Software Architecture Patterns for Serverless Systems. Architecting for innovation with events, autonomous services, and micro frontends** by *John Gilbert*
+- [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
 
 # Idioms
 
