@@ -78,6 +78,8 @@
 
 # MVVM
 
+- Wikipedia
+   - [Model–view–viewmodel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
 - [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
 - [Tutorialspoint / MVVM Tutorial](https://www.tutorialspoint.com/mvvm/index.htm)
 - Microsoft Docs
