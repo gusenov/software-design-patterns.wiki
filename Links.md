@@ -51,7 +51,6 @@
 - **Design Patterns in .NET Core 3. Reusable Approaches in C# and F# for Object-Oriented Software Design** by *Dmitri Nesteruk*
 - **Software Architecture Patterns. Understanding Common Architecture Patterns and When to Use Them** by *Mark Richards*
 - **Software Architecture Patterns for Serverless Systems. Architecting for innovation with events, autonomous services, and micro frontends** by *John Gilbert*
-- [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
 - [**Solutions Architect's Handbook. Kick-start your career as a solutions architect by learning architecture design principles and strategies**](https://www.packtpub.com/product/solutions-architect-s-handbook-second-edition/9781801816618) by *Saurabh Shrivastava, Neelanjali Srivastav* - 588 pages
 
 # Idioms
@@ -110,6 +109,11 @@
 - **Architecture Patterns with Python. Enabling Test-Driven Development, Domain-Driven Design, and Event-Driven Microservices** by *Harry Percival and Bob Gregory*
 - [**Python Programming with Design Patterns**](https://www.informit.com/store/python-programming-with-design-patterns-9780137579938) by *James W. Cooper* - 352 pages
 - [**Python Architecture Patterns. Master API design, event-driven structures, and package management in Python**](https://www.packtpub.com/product/python-architecture-patterns/9781801819992) by *Jaime Buelta* - 594 pages
+
+# Java
+
+- [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
+- [**Hands-On Software Architecture with Java. Learn key architectural techniques and strategies to design efficient and elegant Java applications**](https://www.packtpub.com/product/hands-on-software-architecture-with-java/9781800207301) by *Giuseppe Bonocore* - 510 pages
 
 # Android
 
