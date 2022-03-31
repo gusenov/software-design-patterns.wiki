@@ -50,7 +50,6 @@
 - **[PATTERNS OF SOFTWARE CONSTRUCTION. HOW TO PREDICTABLY BUILD RESULTS](https://link.springer.com/book/10.1007/978-1-4842-7936-6#about)** by *Stephen Rylander* - 145 pages
 - **Design Patterns in .NET Core 3. Reusable Approaches in C# and F# for Object-Oriented Software Design** by *Dmitri Nesteruk*
 - **Software Architecture Patterns. Understanding Common Architecture Patterns and When to Use Them** by *Mark Richards*
-- **Architecture Patterns with Python. Enabling Test-Driven Development, Domain-Driven Design, and Event-Driven Microservices** by *Harry Percival and Bob Gregory*
 - **Software Architecture Patterns for Serverless Systems. Architecting for innovation with events, autonomous services, and micro frontends** by *John Gilbert*
 - [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
 - [**Solutions Architect's Handbook. Kick-start your career as a solutions architect by learning architecture design principles and strategies**](https://www.packtpub.com/product/solutions-architect-s-handbook-second-edition/9781801816618) by *Saurabh Shrivastava, Neelanjali Srivastav* - 588 pages
@@ -105,6 +104,10 @@
 - [C++ Patterns](https://cpppatterns.com/)
 - [cpp-design-patterns.readthedocs.io](https://cpp-design-patterns.readthedocs.io/en/latest/)
 
+# Python
+
+- [Python Design Patterns](https://python-patterns.guide/)
+- **Architecture Patterns with Python. Enabling Test-Driven Development, Domain-Driven Design, and Event-Driven Microservices** by *Harry Percival and Bob Gregory*
 # Android
 
 - [A collection of samples to discuss and showcase different architectural tools and patterns for Android apps](https://github.com/android/architecture-samples)
