@@ -109,6 +109,7 @@
 - [Python Design Patterns](https://python-patterns.guide/)
 - **Architecture Patterns with Python. Enabling Test-Driven Development, Domain-Driven Design, and Event-Driven Microservices** by *Harry Percival and Bob Gregory*
 - [**Python Programming with Design Patterns**](https://www.informit.com/store/python-programming-with-design-patterns-9780137579938) by *James W. Cooper* - 352 pages
+- [**Python Architecture Patterns. Master API design, event-driven structures, and package management in Python**](https://www.packtpub.com/product/python-architecture-patterns/9781801819992) by *Jaime Buelta* - 594 pages
 
 # Android
 
