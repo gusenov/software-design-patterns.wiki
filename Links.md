@@ -80,6 +80,7 @@
 
 # MVVM
 
+- [**MVVM in Delphi. Architecting and Building Model View ViewModel Applications**](https://link.springer.com/book/10.1007/978-1-4842-2214-0) by *John Kouraklis* - 143 pages
 - Wikipedia
    - [Model–view–viewmodel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
 - [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
