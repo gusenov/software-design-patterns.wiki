@@ -179,3 +179,7 @@
 - Tagged
    - ['design-patterns'](https://stackoverflow.com/questions/tagged/design-patterns)
 - [Design Pattern to replace a method with many parameters](https://stackoverflow.com/questions/21376055/design-pattern-to-replace-a-method-with-many-parameters)
+
+# Enterprise
+
+- [**Microsoft .NET: Architecting Applications for the Enterprise**](https://www.microsoftpressstore.com/store/microsoft-.net-architecting-applications-for-the-enterprise-9780735685352) by *Dino Esposito, Andrea Saltarello* - 416 pages
