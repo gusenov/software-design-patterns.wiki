@@ -44,6 +44,7 @@
 - [XUnit Test Patterns](http://xunitpatterns.com/)
 - [Hyrum's Law](https://www.hyrumslaw.com/)
 - [Qt 6.2 / Qt Widgets / Model/View Programming](https://doc.qt.io/qt-6/model-view-programming.html)
+- [Девять главных учебников для архитектора информационных систем: от классики Клеппмана, до современного Хононова](https://vc.ru/life/316698-devyat-glavnyh-uchebnikov-dlya-arhitektora-informacionnyh-sistem-ot-klassiki-kleppmana-do-sovremennogo-hononova)
 
 # Books
 
