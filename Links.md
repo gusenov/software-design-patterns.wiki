@@ -183,3 +183,7 @@
 
 - [**Microsoft .NET: Architecting Applications for the Enterprise**](https://www.microsoftpressstore.com/store/microsoft-.net-architecting-applications-for-the-enterprise-9780735685352) by *Dino Esposito, Andrea Saltarello* - 416 pages
 - [**Enterprise Application Architecture with .NET Core. An architectural journey into Microsoft .NET open source platform**](https://www.packtpub.com/product/enterprise-application-architecture-with-net-core/9781786468888) by *Ganesan Senthilvel, Ovais Mehboob Ahmed Khan, Habib Ahmed Qureshi* - 564 pages
+
+# Courses
+
+- [FH Vorarlberg / System Architectures](https://web.archive.org/web/20210506083317/https://homepages.fhv.at/thjo/lecturenotes/sysarch/index.html)
