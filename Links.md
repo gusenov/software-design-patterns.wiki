@@ -172,6 +172,7 @@
 
 - [Архитектура программного обеспечения](https://vk.com/software_architecture)
 - [Шаблоны проектирования](https://vk.com/design_pattern)
+- https://vk.com/software_architecture
 
 # Stack Overflow
 
