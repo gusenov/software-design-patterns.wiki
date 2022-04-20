@@ -55,6 +55,7 @@
 - [**Solutions Architect's Handbook. Kick-start your career as a solutions architect by learning architecture design principles and strategies**](https://www.packtpub.com/product/solutions-architect-s-handbook-second-edition/9781801816618) by *Saurabh Shrivastava, Neelanjali Srivastav* - 588 pages
 - **The Art of Immutable Architecture. Theory and Practice of Data Management in Distributed Systems** by *Michael L. Perry*
 - **Flux Architecture. Learn to build powerful and scalable applications with Flux, the architecture that serves billions of Facebook users every day** by *Adam Boduch*
+- [**Software Architecture for Busy Developers. Talk and act like a software architect in one weekend**](https://www.packtpub.com/product/software-architecture-for-busy-developers/9781801071598) by *Stéphane Eyskens* - 174 pages
 
 # Idioms
 
