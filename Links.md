@@ -76,6 +76,7 @@
 # MVC
 
 - [Model-View-Controller (MVC) Explained Through Ordering Drinks At The Bar](https://www.freecodecamp.org/news/model-view-controller-mvc-explained-through-ordering-drinks-at-the-bar-efcba6255053/)
+- **[Pro PHP 8 MVC. Model View Controller Architecture-Driven Application Development](https://link.springer.com/book/10.1007/978-1-4842-6957-2#about)** by *Christopher Pitt* - 367 pages
 
 # MVP
 
