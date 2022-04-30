@@ -121,6 +121,10 @@
 - [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
 - [**Hands-On Software Architecture with Java. Learn key architectural techniques and strategies to design efficient and elegant Java applications**](https://www.packtpub.com/product/hands-on-software-architecture-with-java/9781800207301) by *Giuseppe Bonocore* - 510 pages
 
+# TypeScript
+
+- **[TypeScript 4 Design Patterns and Best Practices. Discover effective techniques and design patterns for every programming task](https://www.packtpub.com/product/typescript-4-design-patterns-and-best-practices/9781800563421)** by *Theo Despoudis* - 350 pages
+
 # Android
 
 - [A collection of samples to discuss and showcase different architectural tools and patterns for Android apps](https://github.com/android/architecture-samples)
