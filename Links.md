@@ -188,6 +188,7 @@
 - Tagged
    - ['design-patterns'](https://stackoverflow.com/questions/tagged/design-patterns)
 - [Design Pattern to replace a method with many parameters](https://stackoverflow.com/questions/21376055/design-pattern-to-replace-a-method-with-many-parameters)
+- [Does anybody know from where the "layer of abstraction"/"layer of indirection" quote emerged?](https://stackoverflow.com/questions/2057503/does-anybody-know-from-where-the-layer-of-abstraction-layer-of-indirection-q)
 
 # Enterprise
 
