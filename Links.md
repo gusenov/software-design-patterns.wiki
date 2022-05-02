@@ -57,6 +57,7 @@
 - **The Art of Immutable Architecture. Theory and Practice of Data Management in Distributed Systems** by *Michael L. Perry*
 - **Flux Architecture. Learn to build powerful and scalable applications with Flux, the architecture that serves billions of Facebook users every day** by *Adam Boduch*
 - [**Software Architecture for Busy Developers. Talk and act like a software architect in one weekend**](https://www.packtpub.com/product/software-architecture-for-busy-developers/9781801071598) by *Stéphane Eyskens* - 174 pages
+- **[Interface-Oriented Design](https://pragprog.com/cms/errata/kpiod-errata/)** by *Ken Pugh* - 240 pages
 
 # Idioms
 
