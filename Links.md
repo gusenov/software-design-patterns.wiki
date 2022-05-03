@@ -46,6 +46,7 @@
 - [Qt 6.2 / Qt Widgets / Model/View Programming](https://doc.qt.io/qt-6/model-view-programming.html)
 - [Девять главных учебников для архитектора информационных систем: от классики Клеппмана, до современного Хононова](https://vc.ru/life/316698-devyat-glavnyh-uchebnikov-dlya-arhitektora-informacionnyh-sistem-ot-klassiki-kleppmana-do-sovremennogo-hononova)
 - [**Simple != easy** by *Rich Hickey* (author of Clojure)](https://www.infoq.com/presentations/Simple-Made-Easy/)
+- [InfoQ / Software architecture and design](https://www.infoq.com/architecture-design/)
 
 # Books
 
