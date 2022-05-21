@@ -201,6 +201,7 @@
 
 - [**Microsoft .NET: Architecting Applications for the Enterprise**](https://www.microsoftpressstore.com/store/microsoft-.net-architecting-applications-for-the-enterprise-9780735685352) by *Dino Esposito, Andrea Saltarello* - 416 pages
 - [**Enterprise Application Architecture with .NET Core. An architectural journey into Microsoft .NET open source platform**](https://www.packtpub.com/product/enterprise-application-architecture-with-net-core/9781786468888) by *Ganesan Senthilvel, Ovais Mehboob Ahmed Khan, Habib Ahmed Qureshi* - 564 pages
+- **[Practical Model-Driven Enterprise. Architecture Design a mature enterprise architecture repository using Sparx Systems Enterprise Architect and ArchiMate® 3.1](https://www.packtpub.com/product/practical-model-driven-enterprise-architecture/9781801076166)** by *Mudar Bahri, Joe Williams* - 412 pages
 
 # Courses
 
