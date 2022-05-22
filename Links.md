@@ -60,6 +60,7 @@
 - **Flux Architecture. Learn to build powerful and scalable applications with Flux, the architecture that serves billions of Facebook users every day** by *Adam Boduch*
 - [**Software Architecture for Busy Developers. Talk and act like a software architect in one weekend**](https://www.packtpub.com/product/software-architecture-for-busy-developers/9781801071598) by *Stéphane Eyskens* - 174 pages
 - **[Interface-Oriented Design](https://pragprog.com/cms/errata/kpiod-errata/)** by *Ken Pugh* - 240 pages
+- **[Software Architecture by Example. Using C# and .NET](https://link.springer.com/book/10.1007/978-1-4842-7990-8)** by *Paul Michaels* - 207 pages
 
 # Idioms
 
