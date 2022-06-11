@@ -127,6 +127,7 @@
 
 - [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
 - [**Hands-On Software Architecture with Java. Learn key architectural techniques and strategies to design efficient and elegant Java applications**](https://www.packtpub.com/product/hands-on-software-architecture-with-java/9781800207301) by *Giuseppe Bonocore* - 510 pages
+- **[Java Design Patterns. A Hands-On Experience with Real-World Examples](https://link.springer.com/book/10.1007/978-1-4842-7971-7)** by *Vaskaran Sarcar* - 661 pages
 
 # TypeScript
 
