@@ -49,6 +49,7 @@
 - [**Simple != easy** by *Rich Hickey* (author of Clojure)](https://www.infoq.com/presentations/Simple-Made-Easy/)
 - [InfoQ / Software architecture and design](https://www.infoq.com/architecture-design/)
 - [Modern Trading Applications Architectures: LMAX And Project Reactor](https://www.algotrader.com/intelligence/modern-trading-applications-architectures-an-overview-of-the-lmax-disruptor-pattern-and-project-reactor/)
+- [luminousmen / #architecture](https://luminousmen.com/?tag=architecture)
 
 # Books
 
