@@ -225,6 +225,11 @@
 - [Design Pattern to replace a method with many parameters](https://stackoverflow.com/questions/21376055/design-pattern-to-replace-a-method-with-many-parameters)
 - [Does anybody know from where the "layer of abstraction"/"layer of indirection" quote emerged?](https://stackoverflow.com/questions/2057503/does-anybody-know-from-where-the-layer-of-abstraction-layer-of-indirection-q)
 
+# Software Engineering Stack Exchange
+
+- Tagged
+   - ['design-patterns'](https://softwareengineering.stackexchange.com/questions/tagged/design-patterns)
+
 # Enterprise
 
 - [**Microsoft .NET: Architecting Applications for the Enterprise**](https://www.microsoftpressstore.com/store/microsoft-.net-architecting-applications-for-the-enterprise-9780735685352) by *Dino Esposito, Andrea Saltarello* - 416 pages
