@@ -211,6 +211,12 @@
 - [Шаблоны проектирования](https://vk.com/design_pattern)
 - https://vk.com/software_architecture
 
+# Press
+
+- O’Reilly
+   - Topics
+      - [Software Architecture](https://www.oreilly.com/search/?topics=Software%20Architecture)
+
 # Stack Overflow
 
 - Tagged
