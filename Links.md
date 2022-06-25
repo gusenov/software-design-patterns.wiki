@@ -183,6 +183,10 @@
 - [Шаблоны J2EE](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B_J2EE)
 - [Core J2EE Patterns](http://www.corej2eepatterns.com/index.htm)
 
+# Node.js
+
+- **[Node.js Design Patterns](https://www.packtpub.com/product/node-js-design-patterns/9781839214110)** by *Mario Casciaro , Luciano Mammino* - 660 p.
+
 # Microsoft
 
 - [Microsoft Docs](https://docs.microsoft.com/en-us/)
