@@ -24,6 +24,7 @@
    - [CQRS](https://martinfowler.com/bliki/CQRS.html)
    - [Mocks Aren't Stubs](https://www.martinfowler.com/articles/mocksArentStubs.html)
    - [Using the Rake Build Language](https://martinfowler.com/articles/rake.html)
+   - [The LMAX Architecture](https://martinfowler.com/articles/lmax.html)
 - [Refactoring.com](https://refactoring.com/)
    - [Catalog of Refactorings](https://www.refactoring.com/catalog/)
       - [Introduce Parameter Object](https://www.refactoring.com/catalog/introduceParameterObject.html)
@@ -47,6 +48,7 @@
 - [Девять главных учебников для архитектора информационных систем: от классики Клеппмана, до современного Хононова](https://vc.ru/life/316698-devyat-glavnyh-uchebnikov-dlya-arhitektora-informacionnyh-sistem-ot-klassiki-kleppmana-do-sovremennogo-hononova)
 - [**Simple != easy** by *Rich Hickey* (author of Clojure)](https://www.infoq.com/presentations/Simple-Made-Easy/)
 - [InfoQ / Software architecture and design](https://www.infoq.com/architecture-design/)
+- [Modern Trading Applications Architectures: LMAX And Project Reactor](https://www.algotrader.com/intelligence/modern-trading-applications-architectures-an-overview-of-the-lmax-disruptor-pattern-and-project-reactor/)
 
 # Books
 
@@ -128,6 +130,8 @@
 - [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
 - [**Hands-On Software Architecture with Java. Learn key architectural techniques and strategies to design efficient and elegant Java applications**](https://www.packtpub.com/product/hands-on-software-architecture-with-java/9781800207301) by *Giuseppe Bonocore* - 510 pages
 - **[Java Design Patterns. A Hands-On Experience with Real-World Examples](https://link.springer.com/book/10.1007/978-1-4842-7971-7)** by *Vaskaran Sarcar* - 661 pages
+- Wikipedia
+   - [Disruptor (software)](https://en.wikipedia.org/wiki/Disruptor_(software))
 
 # TypeScript
 
@@ -198,6 +202,7 @@
 
 - Tagged
    - ['design-patterns'](https://stackoverflow.com/questions/tagged/design-patterns)
+   - ['disruptor-pattern'](https://stackoverflow.com/questions/tagged/disruptor-pattern)
 - [Design Pattern to replace a method with many parameters](https://stackoverflow.com/questions/21376055/design-pattern-to-replace-a-method-with-many-parameters)
 - [Does anybody know from where the "layer of abstraction"/"layer of indirection" quote emerged?](https://stackoverflow.com/questions/2057503/does-anybody-know-from-where-the-layer-of-abstraction-layer-of-indirection-q)
 
