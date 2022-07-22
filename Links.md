@@ -2,6 +2,7 @@
    - [Catalog of Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaCatalog/index.html)
       - Domain Logic Patterns
       - Data Source Architectural Patterns
+         - [Active Record](https://www.martinfowler.com/eaaCatalog/activeRecord.html)
       - Object-Relational Behavioral Patterns
       - Object-Relational Structural Patterns
       - Object-Relational Metadata Mapping Patterns
