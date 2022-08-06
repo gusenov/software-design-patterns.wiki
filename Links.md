@@ -147,6 +147,7 @@
 - **[Java Design Patterns. A Hands-On Experience with Real-World Examples](https://link.springer.com/book/10.1007/978-1-4842-7971-7)** by *Vaskaran Sarcar* - 661 pages
 - Wikipedia
    - [Disruptor (software)](https://en.wikipedia.org/wiki/Disruptor_(software))
+- [**Core J2EE Patterns: Best Practices and Design Strategies**](https://www.oreilly.com/library/view/core-j2eetm-patterns/0131422464/) by *Dan Malks, Deepak Alur, John Crupi* - 650 pages
 
 # TypeScript
 
