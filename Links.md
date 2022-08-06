@@ -77,6 +77,7 @@
    - **[Pattern-Oriented Software Architecture: A Pattern Language for Distributed Computing, 4th Volume](https://www.oreilly.com/library/view/pattern-oriented-software-architecture/9780470059029/)** by *Frank Buschmann, Kevlin Henney and Douglas C. Schmidt*
    - **[Pattern Oriented Software Architecture Volume 5: On Patterns and Pattern Languages](https://www.oreilly.com/library/view/pattern-oriented-software/9780471486480/)** by *Frank Buschmann, Kevlin Henney and Douglas C. Schmidt*
 - **[Software Architecture Metrics. Case Studies to Improve the Quality of Your Architecture](https://www.oreilly.com/library/view/software-architecture-metrics/9781098112226/)** by *Christian Ciceri, Dave Farley, Neal Ford, Andrew Harmel-Law, Michael Keeling, Carola Lilienthal, João Rosa, Alexander von Zitzewitz, Rene Weiss, and Eoin Woods* - 199 pages
+- [Язык шаблонов (Кристофер Александер)](https://store.artlebedev.ru/books/izdal/yazyk-shablonov-2022/)
 
 # Idioms
 
