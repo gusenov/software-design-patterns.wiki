@@ -79,6 +79,10 @@
 - **[Software Architecture Metrics. Case Studies to Improve the Quality of Your Architecture](https://www.oreilly.com/library/view/software-architecture-metrics/9781098112226/)** by *Christian Ciceri, Dave Farley, Neal Ford, Andrew Harmel-Law, Michael Keeling, Carola Lilienthal, João Rosa, Alexander von Zitzewitz, Rene Weiss, and Eoin Woods* - 199 pages
 - [Язык шаблонов (Кристофер Александер)](https://store.artlebedev.ru/books/izdal/yazyk-shablonov-2022/)
 
+# Domain-Driven Design
+
+- **[Domain-Driven Design with Java – A Practitioner’s Guide. Create simple, elegant, and valuable software solutions for complex business problems](https://www.packtpub.com/product/domain-driven-design-with-java-a-practitioner-s-guide/9781800560734)** by *Premanand Chandrasekaran, Karthik Krishnan* - 302 pages
+
 # Idioms
 
 - [MAKE STH UP AS YOU GO ALONG](https://dictionary.cambridge.org/dictionary/english/make-sth-up-as-you-go-along)
