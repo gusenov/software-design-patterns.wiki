@@ -164,6 +164,7 @@
 # Android
 
 - [A collection of samples to discuss and showcase different architectural tools and patterns for Android apps](https://github.com/android/architecture-samples)
+- **[Clean Android Architecture. Take a layered approach to writing clean, testable, and decoupled Android applications](https://www.packtpub.com/product/clean-android-architecture/9781803234588)** by *Alexandru Dumbravan* - 366 pages
 
 # Web
 
