@@ -123,6 +123,7 @@
 - [Tutorialspoint / MVVM Tutorial](https://www.tutorialspoint.com/mvvm/index.htm)
 - Microsoft Docs
    - [Simplifying hierarchical ViewModels with collection transforms](https://docs.microsoft.com/en-us/archive/blogs/ryantrem/simplifying-hierarchical-viewmodels-with-collection-transforms)
+- [How To Display And Hide A Control In MVVM Pattern Using Prism Library In WPF](https://www.c-sharpcorner.com/article/how-to-visible-and-hide-the-control-in-mvvm-pattern-using-pr/)
 
 # MVU
 
