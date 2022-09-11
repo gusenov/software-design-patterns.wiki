@@ -279,6 +279,10 @@
 
 - [Active Object](https://wiki.c2.com/?ActiveObject)
 
+# Data transfer object (DTO)
+
+- [Alternatives to DTO](https://blog.frankel.ch/alternatives-dto/)
+
 # LOLZ
 
 - [Screaming architecture](https://twitter.com/Zhuinden/status/1544178855606378496)
