@@ -285,6 +285,14 @@
 
 - [Alternatives to DTO](https://blog.frankel.ch/alternatives-dto/)
 
+# "Uncle Bob" Martin
+
+- [Wikipedia / Robert C. Martin](https://en.wikipedia.org/wiki/Robert_C._Martin)
+- [cleancoder.com](http://cleancoder.com/products)
+- Robert C. Martin Series
+   - [InformIT](https://www.informit.com/imprint/series_detail.aspx?ser=348084)
+   - [Pearson](https://www.pearson.com/us/higher-education/series/Robert-C-Martin-Series/348084.html)
+
 # LOLZ
 
 - [Screaming architecture](https://twitter.com/Zhuinden/status/1544178855606378496)
