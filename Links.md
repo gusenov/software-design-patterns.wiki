@@ -82,6 +82,7 @@
 
 # Domain-Driven Design
 
+- **[Domain Driven Design Quickly](https://www.infoq.com/minibooks/domain-driven-design-quickly/)** by *Abel Avram and with Floyd Marinescu as managing editor* - 104 pages
 - **[Domain-Driven Design with Java – A Practitioner’s Guide. Create simple, elegant, and valuable software solutions for complex business problems](https://www.packtpub.com/product/domain-driven-design-with-java-a-practitioner-s-guide/9781800560734)** by *Premanand Chandrasekaran, Karthik Krishnan* - 302 pages
 
 # Idioms
