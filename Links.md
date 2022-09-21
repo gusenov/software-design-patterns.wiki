@@ -293,6 +293,26 @@
    - [InformIT](https://www.informit.com/imprint/series_detail.aspx?ser=348084)
    - [Pearson](https://www.pearson.com/us/higher-education/series/Robert-C-Martin-Series/348084.html)
 
+# Conferences
+
+- [NDC Conferences](https://www.youtube.com/c/NDCConferences)
+   - [Mark Seemann](https://www.youtube.com/c/NDCConferences/search?query=Mark%20Seemann)
+      - [Functional architecture - The pits of success](https://www.youtube.com/watch?v=US8QG9I1XW0)
+      - [One kata, three languages](https://www.youtube.com/watch?v=Ux5wUSOsEfc)
+      - [From Dependency injection to dependency rejection](https://www.youtube.com/watch?v=cxs7oLGrxQ4)
+      - [Dependency Injection revisited](https://www.youtube.com/watch?v=qBYVW4ghMi8)
+      - [Dependency Injection revisited](https://www.youtube.com/watch?v=4hvIwRHylj0)
+      - [Async injection](https://www.youtube.com/watch?v=o9qL4HcDpIQ)
+      - [Async injection](https://www.youtube.com/watch?v=bVlWWCru-28)
+      - [Async injection](https://www.youtube.com/watch?v=gBfV4jb1HqU)
+      - [Async injection](https://www.youtube.com/watch?v=BsavoQWAVqM)
+      - [Get value out of your monad](https://www.youtube.com/watch?v=F9bznonKc64)
+      - [Fractal Architecture - NDC Porto 2022](https://www.youtube.com/watch?v=t3rSCpcJzm0)
+      - [Fractal architecture - NDC London 2022](https://www.youtube.com/watch?v=bEYkIhHLDmM)
+      - [Fractal Architecture - NDC Copenhagen 2022](https://www.youtube.com/watch?v=FPEEiX5unWI)
+      - [Fractal Architecture - NDC Melbourne 2022](https://www.youtube.com/watch?v=LQmq9-drDVk)
+      - [Repeatable Execution - NDC Copenhagen 2022](https://www.youtube.com/watch?v=Ak1hGQuGBhY)
+
 # LOLZ
 
 - [Screaming architecture](https://twitter.com/Zhuinden/status/1544178855606378496)
