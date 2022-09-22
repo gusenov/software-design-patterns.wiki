@@ -83,7 +83,27 @@
 # Domain-Driven Design
 
 - **[Domain Driven Design Quickly](https://www.infoq.com/minibooks/domain-driven-design-quickly/)** by *Abel Avram and with Floyd Marinescu as managing editor* - 104 pages
+- **[Domain Storytelling. A Collaborative, Visual, and Agile Way to Build Domain-Driven Software](https://domainstorytelling.org/book)** by *Stefan Hofer, Henning Schwentner* - 288 pages
 - **[Domain-Driven Design with Java – A Practitioner’s Guide. Create simple, elegant, and valuable software solutions for complex business problems](https://www.packtpub.com/product/domain-driven-design-with-java-a-practitioner-s-guide/9781800560734)** by *Premanand Chandrasekaran, Karthik Krishnan* - 302 pages
+- **[Domain Modeling Made Functional. Tackle Software Complexity with Domain-Driven Design and F#](https://pragprog.com/titles/swdddf/domain-modeling-made-functional/)** by *Scott Wlaschin* - 310 pages
+   - Part I — Understanding the Domain
+      1. Introducing Domain-Driven Design
+      2. Understanding the Domain
+      3. A Functional Architecture
+   - Part II — Modeling the Domain
+      4. Understanding Types
+      5. Domain Modeling with Types
+      6. Integrity and Consistency in the Domain
+      7. Modeling Workflows as Pipelines
+   - Part III — Implementing the Model
+      8. Understanding Functions
+      9. Implementation: Composing a Pipeline
+      10. Implementation: Working with Errors
+      11. Serialization
+      12. Persistence
+      13. Evolving a Design and Keeping It Clean
+- **[Hands-On Domain-Driven Design with .NET Core. Tackling complexity in the heart of software by putting DDD principles into practice](https://www.packtpub.com/product/hands-on-domain-driven-design-with-net-core/9781788834094)** by *Alexey Zimarev* - 446 pages
+- **[Practical Domain-Driven Design in Enterprise Java. Using Jakarta EE, Eclipse MicroProfile, Spring Boot, and the Axon Framework](https://link.springer.com/book/10.1007/978-1-4842-4543-9)** by *Vijay Nair* - 379 pages
 
 # Idioms
 
