@@ -207,6 +207,7 @@
 - [Category:Architecture description language](https://en.wikipedia.org/wiki/Category:Architecture_description_language)
 - [Template:Design Patterns patterns](https://en.wikipedia.org/wiki/Template:Design_Patterns_patterns)
 - [Reactor pattern](https://en.wikipedia.org/wiki/Reactor_pattern)
+- [Interface-based programming](https://en.wikipedia.org/wiki/Interface-based_programming)
 
 # Game
 
