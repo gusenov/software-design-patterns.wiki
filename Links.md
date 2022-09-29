@@ -79,6 +79,7 @@
 - **[Software Architecture Metrics. Case Studies to Improve the Quality of Your Architecture](https://www.oreilly.com/library/view/software-architecture-metrics/9781098112226/)** by *Christian Ciceri, Dave Farley, Neal Ford, Andrew Harmel-Law, Michael Keeling, Carola Lilienthal, João Rosa, Alexander von Zitzewitz, Rene Weiss, and Eoin Woods* - 199 pages
 - [Язык шаблонов (Кристофер Александер)](https://store.artlebedev.ru/books/izdal/yazyk-shablonov-2022/)
 - **[Code That Fits in Your Head: Heuristics for Software Engineering](https://blog.ploeh.dk/2021/06/14/new-book-code-that-fits-in-your-head/)** by *Mark Seemann* - 406 pages
+- **[Essential Skills for the Agile Developer. A Guide to Better Programming and Design](https://www.oreilly.com/library/view/essential-skills-for/9780321700469/)** by *Alan Shalloway, Scott Bain, Ken Pugh, Amir Kolsky* - 272 pages
 
 # Domain-Driven Design
 
