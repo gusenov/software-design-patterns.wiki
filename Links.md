@@ -219,6 +219,15 @@
 
 - [A pattern language for microservices](https://microservices.io/patterns/index.html)
 
+# Messaging
+
+- Disruptor
+   - Stack Overflow
+      - [What is LMAX Disruptor Design Pattern?](https://stackoverflow.com/questions/14630901/what-is-lmax-disruptor-design-pattern)
+      - [java - How to implement a demultiplexer using the disruptor pattern?](https://stackoverflow.com/questions/23829457/how-to-implement-a-demultiplexer-using-the-disruptor-pattern)
+   - Software Engineering Stack Exchange
+      - [java - Can someone explain in simple terms what is the disruptor pattern?](https://softwareengineering.stackexchange.com/questions/244826/can-someone-explain-in-simple-terms-what-is-the-disruptor-pattern)
+
 # Java
 
 - [Design patterns implemented in Java](https://github.com/iluwatar/java-design-patterns)
@@ -330,10 +339,11 @@
       - [Async injection](https://www.youtube.com/watch?v=gBfV4jb1HqU)
       - [Async injection](https://www.youtube.com/watch?v=BsavoQWAVqM)
       - [Get value out of your monad](https://www.youtube.com/watch?v=F9bznonKc64)
-      - [Fractal Architecture - NDC Porto 2022](https://www.youtube.com/watch?v=t3rSCpcJzm0)
-      - [Fractal architecture - NDC London 2022](https://www.youtube.com/watch?v=bEYkIhHLDmM)
-      - [Fractal Architecture - NDC Copenhagen 2022](https://www.youtube.com/watch?v=FPEEiX5unWI)
-      - [Fractal Architecture - NDC Melbourne 2022](https://www.youtube.com/watch?v=LQmq9-drDVk)
+      - Fractal Architecture
+         - [NDC Porto 2022](https://www.youtube.com/watch?v=t3rSCpcJzm0)
+         - [NDC London 2022](https://www.youtube.com/watch?v=bEYkIhHLDmM)
+         - [NDC Copenhagen 2022](https://www.youtube.com/watch?v=FPEEiX5unWI)
+         - [NDC Melbourne 2022](https://www.youtube.com/watch?v=LQmq9-drDVk)
       - [Repeatable Execution - NDC Copenhagen 2022](https://www.youtube.com/watch?v=Ak1hGQuGBhY)
 
 # LOLZ
