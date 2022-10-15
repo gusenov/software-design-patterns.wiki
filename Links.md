@@ -68,7 +68,6 @@
 - **The Art of Immutable Architecture. Theory and Practice of Data Management in Distributed Systems** by *Michael L. Perry*
 - **Flux Architecture. Learn to build powerful and scalable applications with Flux, the architecture that serves billions of Facebook users every day** by *Adam Boduch*
 - [**Software Architecture for Busy Developers. Talk and act like a software architect in one weekend**](https://www.packtpub.com/product/software-architecture-for-busy-developers/9781801071598) by *Stéphane Eyskens* - 174 pages
-- **[Interface-Oriented Design](https://pragprog.com/cms/errata/kpiod-errata/)** by *Ken Pugh* - 240 pages
 - **[Software Architecture by Example. Using C# and .NET](https://link.springer.com/book/10.1007/978-1-4842-7990-8)** by *Paul Michaels* - 207 pages
 - POSA
    - [Wikipedia / Pattern-Oriented Software Architecture](https://en.wikipedia.org/wiki/Pattern-Oriented_Software_Architecture)
@@ -81,6 +80,14 @@
 - [Язык шаблонов (Кристофер Александер)](https://store.artlebedev.ru/books/izdal/yazyk-shablonov-2022/)
 - **[Code That Fits in Your Head: Heuristics for Software Engineering](https://blog.ploeh.dk/2021/06/14/new-book-code-that-fits-in-your-head/)** by *Mark Seemann* - 406 pages
 - **[Essential Skills for the Agile Developer. A Guide to Better Programming and Design](https://www.oreilly.com/library/view/essential-skills-for/9780321700469/)** by *Alan Shalloway, Scott Bain, Ken Pugh, Amir Kolsky* - 272 pages
+
+# Interface
+
+- **[Interface-Oriented Design](https://pragprog.com/cms/errata/kpiod-errata/)** by *Ken Pugh* - 240 pages
+- [Interfaces Should Be Adjectives](https://wiki.c2.com/?InterfacesShouldBeAdjectives)
+- [*Interface names should be adjectives. They should end with “able” or “ible” whenever the interface provides a capability; otherwise, they should be nouns.*](https://www.oreilly.com/library/view/java-8-pocket/9781491901083/ch01.html)
+- Wiki
+   - [Interface-based programming](https://en.wikipedia.org/wiki/Interface-based_programming)
 
 # Domain-Driven Design
 
@@ -205,11 +212,9 @@
 - [Category:Anti-patterns](https://en.wikipedia.org/wiki/Category:Anti-patterns)
    - [Категория:Антипаттерны](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%90%D0%BD%D1%82%D0%B8%D0%BF%D0%B0%D1%82%D1%82%D0%B5%D1%80%D0%BD%D1%8B)
 - [Category:Architectural pattern (computer science)](https://en.wikipedia.org/wiki/Category:Architectural_pattern_(computer_science))
-- [Interface-based programming](https://en.wikipedia.org/wiki/Interface-based_programming)
 - [Category:Architecture description language](https://en.wikipedia.org/wiki/Category:Architecture_description_language)
 - [Template:Design Patterns patterns](https://en.wikipedia.org/wiki/Template:Design_Patterns_patterns)
 - [Reactor pattern](https://en.wikipedia.org/wiki/Reactor_pattern)
-- [Interface-based programming](https://en.wikipedia.org/wiki/Interface-based_programming)
 - [Tombstone (programming)](https://en.wikipedia.org/wiki/Tombstone_(programming))
 
 # Game
