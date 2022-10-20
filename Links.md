@@ -216,6 +216,7 @@
 - [Template:Design Patterns patterns](https://en.wikipedia.org/wiki/Template:Design_Patterns_patterns)
 - [Reactor pattern](https://en.wikipedia.org/wiki/Reactor_pattern)
 - [Tombstone (programming)](https://en.wikipedia.org/wiki/Tombstone_(programming))
+- [Unidirectional Data Flow (computer science)](https://en.wikipedia.org/wiki/Unidirectional_Data_Flow_(computer_science))
 
 # Game
 
