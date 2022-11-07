@@ -120,6 +120,8 @@
 
 # SOLID
 
+- Wikipedia
+   - [SOLID (объектно-ориентированное программирование)](https://ru.wikipedia.org/wiki/SOLID_(%D0%BE%D0%B1%D1%8A%D0%B5%D0%BA%D1%82%D0%BD%D0%BE-%D0%BE%D1%80%D0%B8%D0%B5%D0%BD%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5))
 - [SOLID Principles](https://www.syncfusion.com/succinctly-free-ebooks/solidprinciplessuccinctly)
 
 # IoC, DI
@@ -150,6 +152,7 @@
 - [**MVVM in Delphi. Architecting and Building Model View ViewModel Applications**](https://link.springer.com/book/10.1007/978-1-4842-2214-0) by *John Kouraklis* - 143 pages
 - Wikipedia
    - [Model–view–viewmodel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
+      - MVVM is an [architectural pattern](https://en.wikipedia.org/wiki/Architectural_pattern) in computer software that facilitates the separation of the development of the graphical user interface (GUI; the view)—be it via a markup language or GUI code—from the development of the [business logic](https://en.wikipedia.org/wiki/Business_logic) or back-end logic (the model) such that the view is not dependent upon any specific model platform.
 - [Learn MVVM - Easy Step by Step Tutorial](https://www.learnmvvm.com/)
 - [Tutorialspoint / MVVM Tutorial](https://www.tutorialspoint.com/mvvm/index.htm)
 - Microsoft Docs
@@ -208,6 +211,7 @@
 
 # Wikipedia
 
+- [Law of Demeter](https://en.wikipedia.org/wiki/Law_of_Demeter)
 - [GRASP (object-oriented design)](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design))
 - [Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern)
 - [Приёмы объектно-ориентированного проектирования. Паттерны проектирования](https://ru.wikipedia.org/wiki/Design_Patterns)
@@ -221,6 +225,15 @@
 - [Reactor pattern](https://en.wikipedia.org/wiki/Reactor_pattern)
 - [Tombstone (programming)](https://en.wikipedia.org/wiki/Tombstone_(programming))
 - [Unidirectional Data Flow (computer science)](https://en.wikipedia.org/wiki/Unidirectional_Data_Flow_(computer_science))
+- [Architectural pattern](https://en.wikipedia.org/wiki/Architectural_pattern)
+- [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)
+   - *Layered designs in information systems are another embodiment of separation of concerns (e.g., presentation layer, business logic layer, data access layer, persistence layer).*
+- [Multitier architecture](https://en.wikipedia.org/wiki/Multitier_architecture)
+   - In a logical multilayer architecture for an information system with an object-oriented design, the following four are the most common:
+     - Presentation layer (a.k.a. UI layer, view layer, presentation tier in multitier architecture)
+     - Application layer (a.k.a. [service layer](https://en.wikipedia.org/wiki/Service_layer_pattern) or [GRASP](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)) [Controller](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)#Controller) Layer)
+     - [Business layer](https://en.wikipedia.org/wiki/Business_logic) (a.k.a. business logic layer (BLL), domain logic layer)
+     - [Data access layer](https://en.wikipedia.org/wiki/Data_access_layer) (a.k.a. [persistence layer](https://en.wikipedia.org/wiki/Persistence_layer), logging, networking, and other services which are required to support a particular business layer)
 
 # Game
 
