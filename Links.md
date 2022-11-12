@@ -73,6 +73,7 @@
 - **[Software Architecture by Example. Using C# and .NET](https://link.springer.com/book/10.1007/978-1-4842-7990-8)** by *Paul Michaels* - 207 pages
 - POSA
    - [Wikipedia / Pattern-Oriented Software Architecture](https://en.wikipedia.org/wiki/Pattern-Oriented_Software_Architecture)
+   - [Software Patterns, Pattern Languages, and Frameworks for Middleware and Applications](https://www.dre.vanderbilt.edu/~schmidt/patterns-frameworks.html)
    - **[Pattern-Oriented Software Architecture, Volume 1, A System of Patterns](https://www.oreilly.com/library/view/pattern-oriented-software-architecture/9781118725269/)** by *Frank Buschmann, Regine Meunier, Hans Rohnert, Peter Sommerlad and Michael Stal*
    - **[Pattern-Oriented Software Architecture, Volume 2, Patterns for Concurrent and Networked Objects](https://www.oreilly.com/library/view/pattern-oriented-software-architecture/9781118725177/)** by *Douglas C. Schmidt, Michael Stal, Hans Rohnert and Frank Buschmann*
    - **[Pattern-Oriented Software Architecture Volume 3: Patterns for Resource Management](https://www.oreilly.com/library/view/pattern-oriented-software-architecture/9780470845257/)** by *Michael Kircher and Prashant Jain*
