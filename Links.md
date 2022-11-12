@@ -320,6 +320,13 @@
 - Wikipedia
    - [Category:Enterprise architecture](https://en.wikipedia.org/wiki/Category:Enterprise_architecture)
    - [ArchiMate (originally from Architecture-Animate) is an open and independent enterprise architecture modeling language to support the description, analysis and visualization of architecture within and across business domains in an unambiguous way.](https://en.wikipedia.org/wiki/ArchiMate)
+- [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/)
+   - [Wikipedia](https://en.wikipedia.org/wiki/Enterprise_Integration_Patterns)
+   - [Martin Fowler](https://martinfowler.com/books/eip.html)
+   - [Spring Integration](https://spring.io/projects/spring-integration)  *Extends the Spring programming model to support the well-known Enterprise Integration Patterns.*
+   - [Apache Camel / Enterprise Integration Patterns](https://camel.apache.org/components/eips/enterprise-integration-patterns.html)
+   - [Red Hat Fuse 7.11 / Apache Camel Development Guide / Chapter 3. Introducing Enterprise Integration Patterns](https://access.redhat.com/documentation/en-us/red_hat_fuse/7.11/html/apache_camel_development_guide/introtoeip)
+   - [Visual Paradigm](https://online.visual-paradigm.com/knowledge/software-design/what-is-enterprise-integration-patterns)
 - [Deloitte / Cloud & Engineering](https://engineering.deloitte.com.au/articles)
    - [Articles / Enterprise Integration Patterns](https://engineering.deloitte.com.au/articles/tag/enterprise-integration-patterns)
 
