@@ -56,6 +56,7 @@
    - [Concurrency Patterns: Active Object Pattern](https://learndesignpatterns.quora.com/Concurrency-Patterns-Active-Object-Pattern)
 - [RSDN / Статьи / Проектирование ПО / Паттерны проектирования](https://rsdn.org/summary/864.xml)
 - [stanislaw/SoftwareDesignHeuristics: Heuristics for software design, development, testing, and maintenance programming.](https://github.com/stanislaw/SoftwareDesignHeuristics)
+- [EventHelix / Design Patterns](https://www.eventhelix.com/design-patterns/)
 
 # Books
 
