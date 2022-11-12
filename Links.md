@@ -320,6 +320,8 @@
 - Wikipedia
    - [Category:Enterprise architecture](https://en.wikipedia.org/wiki/Category:Enterprise_architecture)
    - [ArchiMate (originally from Architecture-Animate) is an open and independent enterprise architecture modeling language to support the description, analysis and visualization of architecture within and across business domains in an unambiguous way.](https://en.wikipedia.org/wiki/ArchiMate)
+- [Deloitte / Cloud & Engineering](https://engineering.deloitte.com.au/articles)
+   - [Articles / Enterprise Integration Patterns](https://engineering.deloitte.com.au/articles/tag/enterprise-integration-patterns)
 
 # Courses
 
