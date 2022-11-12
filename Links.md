@@ -178,6 +178,10 @@
 
 - [ReduxKotlin / Redux can be described in three fundamental principles](https://reduxkotlin.org/introduction/three-principles)
 
+# Observing
+
+- [Introduction to Key-Value Observing Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/KeyValueObserving/)
+
 # C++
 
 - [API Design for C++](https://apibook.com/blog/)
