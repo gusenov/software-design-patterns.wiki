@@ -239,6 +239,11 @@
 
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/contents.html)
 
+# SOA
+
+- [Service Oriented Architecture: An Integration Blueprint](https://www.packtpub.com/product/service-oriented-architecture-an-integration-blueprint/9781849681049) by *Guido Schmutz , Peter Welkenbach , Daniel Liebhart* - 240 pages
+- [**SOA Patterns**](https://www.manning.com/books/soa-patterns) by *Arnon Rotem-Gal-Oz* - 296 pages
+
 # Microservices
 
 - [A pattern language for microservices](https://microservices.io/patterns/index.html)
