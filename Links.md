@@ -83,6 +83,7 @@
 - [Язык шаблонов (Кристофер Александер)](https://store.artlebedev.ru/books/izdal/yazyk-shablonov-2022/)
 - **[Code That Fits in Your Head: Heuristics for Software Engineering](https://blog.ploeh.dk/2021/06/14/new-book-code-that-fits-in-your-head/)** by *Mark Seemann* - 406 pages
 - **[Essential Skills for the Agile Developer. A Guide to Better Programming and Design](https://www.oreilly.com/library/view/essential-skills-for/9780321700469/)** by *Alan Shalloway, Scott Bain, Ken Pugh, Amir Kolsky* - 272 pages
+- **[Software Architecture for Web Developers. An introductory guide for developers striving to take the first steps toward software architecture or just looking to grow as professionals](https://www.packtpub.com/product/software-architecture-for-web-developers/9781803237916)** by *Mihaela Roxana Ghidersa* - 116 pages
 
 # Interface
 
