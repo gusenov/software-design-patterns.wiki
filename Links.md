@@ -19,6 +19,7 @@
       - Events
       - Accounting Patterns
       - Presentation Patterns
+         - [Observer Synchronization](https://martinfowler.com/eaaDev/MediatedSynchronization.html)
          - [Separated Presentation](https://martinfowler.com/eaaDev/SeparatedPresentation.html)
       - Base Patterns
       - Unclassified
