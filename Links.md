@@ -182,6 +182,13 @@
 
 - [Introduction to Key-Value Observing Programming Guide](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/KeyValueObserving/)
 
+# FSM
+
+- Wikipedia
+   - [Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine)
+- [Boost Library Documentation - State Machines](https://www.boost.org/doc/libs/?view=category_state)
+   - [The Boost Statechart Library](https://www.boost.org/doc/libs/release/libs/statechart/)
+
 # C++
 
 - [API Design for C++](https://apibook.com/blog/)
