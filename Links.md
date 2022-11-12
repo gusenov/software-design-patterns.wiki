@@ -187,6 +187,10 @@
 - [**Python Architecture Patterns. Master API design, event-driven structures, and package management in Python**](https://www.packtpub.com/product/python-architecture-patterns/9781801819992) by *Jaime Buelta* - 594 pages
 - **[Practical Python Design Patterns. Pythonic Solutions to Common Problems](https://link.springer.com/book/10.1007/978-1-4842-2680-3#about)** by *Wessel Badenhorst* - 350 pages
 
+# Go
+
+- [tmrts/go-patterns: Curated list of Go design patterns, recipes and idioms](https://github.com/tmrts/go-patterns)
+
 # Java
 
 - [**Designing Hexagonal Architecture with Java. An architect's guide to building maintainable and change-tolerant applications with Java and Quarkus**](https://www.packtpub.com/product/designing-hexagonal-architecture-with-java-and-quarkus/9781801816489) by *Davi Vieira* - 460 pages
