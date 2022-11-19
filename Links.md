@@ -59,6 +59,7 @@
 - [stanislaw/SoftwareDesignHeuristics: Heuristics for software design, development, testing, and maintenance programming.](https://github.com/stanislaw/SoftwareDesignHeuristics)
 - [EventHelix / Design Patterns](https://www.eventhelix.com/design-patterns/)
 - [Workflow Patterns](http://www.workflowpatterns.com/)
+- [InfoQ / Integration Patterns](https://www.infoq.com/integration_patterns/)
 
 # Books
 
