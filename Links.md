@@ -344,6 +344,7 @@
 - **[Enterprise Systems Architecture. Aligning Business Operating Models to Technology Landscapes](https://link.springer.com/book/10.1007/978-1-4842-8646-3)** by *Daljit Roy Banger* - 291 pages
 - Wikipedia
    - [Category:Enterprise architecture](https://en.wikipedia.org/wiki/Category:Enterprise_architecture)
+   - [Enterprise service bus](https://en.wikipedia.org/wiki/Enterprise_service_bus)
    - [ArchiMate (originally from Architecture-Animate) is an open and independent enterprise architecture modeling language to support the description, analysis and visualization of architecture within and across business domains in an unambiguous way.](https://en.wikipedia.org/wiki/ArchiMate)
 - [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Enterprise_Integration_Patterns)
