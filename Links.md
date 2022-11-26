@@ -256,6 +256,9 @@
      - Application layer (a.k.a. [service layer](https://en.wikipedia.org/wiki/Service_layer_pattern) or [GRASP](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)) [Controller](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design)#Controller) Layer)
      - [Business layer](https://en.wikipedia.org/wiki/Business_logic) (a.k.a. business logic layer (BLL), domain logic layer)
      - [Data access layer](https://en.wikipedia.org/wiki/Data_access_layer) (a.k.a. [persistence layer](https://en.wikipedia.org/wiki/Persistence_layer), logging, networking, and other services which are required to support a particular business layer)
+- [Event-driven architecture](https://en.wikipedia.org/wiki/Event-driven_architecture)
+- [Категория:Проектирование программного обеспечения](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F)
+- [Category:Software design](https://en.wikipedia.org/wiki/Category:Software_design)
 
 # Game
 
