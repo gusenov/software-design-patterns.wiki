@@ -264,6 +264,10 @@
 
 - [Game Programming Patterns](https://gameprogrammingpatterns.com/contents.html)
 
+# API
+
+- **[Patterns for API Design: Simplifying Integration with Loosely Coupled Message Exchanges](https://www.pearson.com/en-us/subject-catalog/p/patterns-for-api-design-simplifying-integration-with-loosely-coupled-message-exchanges/P200000002117/9780137670109)** by *Olaf Zimmermann, Mirko Stocker, Daniel Lubke, Uwe Zdun, Cesare Pautasso* - 544 pages
+
 # SOA
 
 - [Service Oriented Architecture: An Integration Blueprint](https://www.packtpub.com/product/service-oriented-architecture-an-integration-blueprint/9781849681049) by *Guido Schmutz , Peter Welkenbach , Daniel Liebhart* - 240 pages
