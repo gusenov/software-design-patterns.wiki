@@ -233,6 +233,7 @@
 
 # Wikipedia
 
+- [Категория:Проектирование](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 - [Category:Patterns](https://en.wikipedia.org/wiki/Category:Patterns)
 - [Law of Demeter](https://en.wikipedia.org/wiki/Law_of_Demeter)
 - [GRASP (object-oriented design)](https://en.wikipedia.org/wiki/GRASP_(object-oriented_design))
@@ -357,6 +358,7 @@
    - [Category:Enterprise architecture](https://en.wikipedia.org/wiki/Category:Enterprise_architecture)
    - [Enterprise service bus](https://en.wikipedia.org/wiki/Enterprise_service_bus)
    - [ArchiMate (originally from Architecture-Animate) is an open and independent enterprise architecture modeling language to support the description, analysis and visualization of architecture within and across business domains in an unambiguous way.](https://en.wikipedia.org/wiki/ArchiMate)
+   - [Enterprise architecture artifacts](https://en.wikipedia.org/wiki/Enterprise_architecture_artifacts) *provide descriptions of an organization from different perspectives important for the various actors involved in strategic decision-making and implementation of IT systems.*
 - [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/)
    - [Wikipedia](https://en.wikipedia.org/wiki/Enterprise_Integration_Patterns)
    - [Martin Fowler](https://martinfowler.com/books/eip.html)
