@@ -375,6 +375,13 @@
 - Coursera
    - [Шаблоны проектирования](https://www.coursera.org/learn/design-patterns)
 
+# Specification
+
+- **[Software Abstractions. Logic, Language, and Analysis](https://mitpress.mit.edu/9780262528900/software-abstractions/)** by *Daniel Jackson* - 376 pages
+- **[Practical TLA+. Planning Driven Development](https://link.springer.com/book/10.1007/978-1-4842-3829-5)** by *Hillel Wayne (specializes in formal methods and specification)* - 244 pages
+- **[Software Specification Methods](https://www.wiley.com/en-us/Software+Specification+Methods-p-9781905209347)** edited by *Henri Habrias, Marc Frappier* - 418 pages
+    - UML, Z, TLA+, SAZ, B, OMT, VHDL, Estelle, SDL and LOTOS
+
 # Concurrency
 
 - Wikipedia
