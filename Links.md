@@ -24,6 +24,7 @@
       - Base Patterns
       - Unclassified
    - [CQRS](https://martinfowler.com/bliki/CQRS.html)
+   - [GivenWhenThen](https://martinfowler.com/bliki/GivenWhenThen.html)  *is a style of representing tests - or as its advocates would say - specifying a system's behavior using [SpecificationByExample](https://martinfowler.com/bliki/SpecificationByExample.html).*
    - [Mocks Aren't Stubs](https://www.martinfowler.com/articles/mocksArentStubs.html)
    - [Using the Rake Build Language](https://martinfowler.com/articles/rake.html)
    - [The LMAX Architecture](https://martinfowler.com/articles/lmax.html)
