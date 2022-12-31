@@ -255,6 +255,9 @@
 - [Tombstone (programming)](https://en.wikipedia.org/wiki/Tombstone_(programming))
 - [Unidirectional Data Flow (computer science)](https://en.wikipedia.org/wiki/Unidirectional_Data_Flow_(computer_science))
 - [Architectural pattern](https://en.wikipedia.org/wiki/Architectural_pattern)
+- [ADR](https://en.wikipedia.org/wiki/ADR)  *Architectural decision record*
+- [Architectural decision](https://en.wikipedia.org/wiki/Architectural_decision)
+- [Architecturally significant requirements](https://en.wikipedia.org/wiki/Architecturally_significant_requirements)
 - [Separation of concerns](https://en.wikipedia.org/wiki/Separation_of_concerns)
    - *Layered designs in information systems are another embodiment of separation of concerns (e.g., presentation layer, business logic layer, data access layer, persistence layer).*
 - [Multitier architecture](https://en.wikipedia.org/wiki/Multitier_architecture)
@@ -267,6 +270,7 @@
 - [Категория:Проектирование программного обеспечения](https://ru.wikipedia.org/wiki/%D0%9A%D0%B0%D1%82%D0%B5%D0%B3%D0%BE%D1%80%D0%B8%D1%8F:%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%BE%D0%B3%D0%BE_%D0%BE%D0%B1%D0%B5%D1%81%D0%BF%D0%B5%D1%87%D0%B5%D0%BD%D0%B8%D1%8F)
 - [Category:Software design](https://en.wikipedia.org/wiki/Category:Software_design)
 - [Modular design](https://en.wikipedia.org/wiki/Modular_design)
+- [Happy path](https://en.wikipedia.org/wiki/Happy_path)  *is a default scenario featuring no exceptional or error conditions.*
 
 # Game
 
