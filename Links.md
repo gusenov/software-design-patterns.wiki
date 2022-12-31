@@ -435,6 +435,13 @@
          - [NDC Melbourne 2022](https://www.youtube.com/watch?v=LQmq9-drDVk)
       - [Repeatable Execution - NDC Copenhagen 2022](https://www.youtube.com/watch?v=Ak1hGQuGBhY)
 
+# Blogs
+
+- [Архитектура ИТ-решений](https://mxsmirnov.com/) (Максим Смирнов)
+   - [YouTube](https://www.youtube.com/@mxsmirnov/videos)
+   - [Как понять, что вы разговариваете с настоящим ИТ-архитектором](https://mxsmirnov.com/2020/07/07/real-architect/)
+      - *основной тип архитектурных утверждений – это сравнение альтернатив: с точки зрения доступности А лучше B, но достигается это за счет ухудшения таких-то других характеристик*
+
 # LOLZ
 
 - [Screaming architecture](https://twitter.com/Zhuinden/status/1544178855606378496)
