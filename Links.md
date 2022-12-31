@@ -62,6 +62,7 @@
 - [Workflow Patterns](http://www.workflowpatterns.com/)
 - [Microprocess Architecture](https://colossal.gitbook.io/microprocess/)
 - [InfoQ / Integration Patterns](https://www.infoq.com/integration_patterns/)
+- [Mobile Application Pattern Language](https://sites.google.com/site/mobileapppatternlanguage/)
 
 # Books
 
