@@ -63,6 +63,7 @@
 - [Microprocess Architecture](https://colossal.gitbook.io/microprocess/)
 - [InfoQ / Integration Patterns](https://www.infoq.com/integration_patterns/)
 - [Mobile Application Pattern Language](https://sites.google.com/site/mobileapppatternlanguage/)
+- [Architecture Tradeoff Analysis Method Collection](https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=513908)  *a method for evaluating software architectures against quality attribute goals.*
 
 # Books
 
