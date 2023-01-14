@@ -447,3 +447,7 @@
 # LOLZ
 
 - [Screaming architecture](https://twitter.com/Zhuinden/status/1544178855606378496)
+
+# Diagrams
+
+- [BAM Weblog / Architecture diagrams should be code](https://brianmckenna.org/blog/architecture_code)
