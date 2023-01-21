@@ -416,8 +416,17 @@
    - [InformIT](https://www.informit.com/imprint/series_detail.aspx?ser=348084)
    - [Pearson](https://www.pearson.com/us/higher-education/series/Robert-C-Martin-Series/348084.html)
 
-# Conferences
+# Talk
 
+- YouTube / [Vertical Slicing Architectures](https://www.youtube.com/watch?v=H7HWOlANX78&ab_channel=CraftSoftwarewithVictorRentea)  [*talk about Vertical Slicing Architectures*](https://www.meetup.com/bucharest-software-craftsmanship-community/events/289943237/)
+   - Throughout the years, the Concentric Architectures (Onion, [Hexagonal](https://alistair.cockburn.us/hexagonal-architecture/), [Clean-](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)..) have grown into the undisputed leader among backend systems architectures. With the rise of Domain-Driven Design, keeping your Domain ring 'agnostic' to the outside world has become the norm today.
+   - But history proved that any 'norm' in software architectures will cause overengineering if applied without criticism. After a brief recap of these architectures, their pitfalls, and weaknesses, we'll see two alternatives that segregate code not in 'layers' or 'rings' but in vertical slices: Feature Slicing and Modular Monolith.
+   - If you never heard of the Onion/Hexagonal/Ports-and-adapters/Clean Architecture, you probably need to read a bit ahead to be able to follow. So here are some optional prep materials:
+      - Clean Architecture - [Uncle Bob's Article](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+      - [Pragmatic Clean Architecture](https://www.youtube.com/watch?v=ewe68u1v6bo&list=PLggcOULvfLL_MfFS_O0MKQ5W_6oWWbIw5&index=8&t=3s)
+      - Overview of Architectures (with a superb picture) - [article by Roberto Graca](https://herbertograca.com/2017/11/16/explicit-architecture-01-ddd-hexagonal-onion-clean-cqrs-how-i-put-it-all-together/)
+      - Progressive breakdown of a Majestic Monolith: [a brilliant talk by Axel Fontaine](https://www.youtube.com/watch?v=BOvxJaklcr0&list=PLggcOULvfLL8zIYIX6gnNr4bNRSsoMYdz&index=34)
+      - Modular Monoliths - [a talk by Simon Brown](https://www.youtube.com/watch?v=5OjqD-ow8GE&list=PLggcOULvfLL8zIYIX6gnNr4bNRSsoMYdz&index=81&t=1900s)
 - [NDC Conferences](https://www.youtube.com/c/NDCConferences)
    - [Mark Seemann](https://www.youtube.com/c/NDCConferences/search?query=Mark%20Seemann)
       - [Functional architecture - The pits of success](https://www.youtube.com/watch?v=US8QG9I1XW0)
