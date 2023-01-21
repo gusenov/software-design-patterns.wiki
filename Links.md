@@ -290,6 +290,16 @@
 # Microservices
 
 - [A pattern language for microservices](https://microservices.io/patterns/index.html)
+- [Google Cloud](https://cloud.google.com/)
+   - [Google Cloud Topics](https://cloud.google.com/learn/)
+      - [What Is Microservices Architecture?](https://cloud.google.com/learn/what-is-microservices-architecture)
+- [Atlassian](https://www.atlassian.com/)
+   - [Microservices principles](https://www.atlassian.com/microservices)
+      - [Microservices Architecture](https://www.atlassian.com/microservices/microservices-architecture)
+         - [How to build microservices](https://www.atlassian.com/microservices/microservices-architecture/building-microservices)
+- [.NET Microservices: Architecture for Containerized .NET Applications](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/)
+   - [Designing and Developing Multi Container and Microservice Based .NET Applications](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/)
+      - [Designing a microservice-oriented application](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/microservice-application-design)
 
 # Messaging
 
