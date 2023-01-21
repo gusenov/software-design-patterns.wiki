@@ -273,6 +273,13 @@
 - [Category:Software design](https://en.wikipedia.org/wiki/Category:Software_design)
 - [Modular design](https://en.wikipedia.org/wiki/Modular_design)
 - [Happy path](https://en.wikipedia.org/wiki/Happy_path)  *is a default scenario featuring no exceptional or error conditions.*
+- [Workflow pattern](https://en.wikipedia.org/wiki/Workflow_pattern)  *is a specialized form of design pattern as defined in the area of software engineering or business process engineering.*
+- [Process architecture](https://en.wikipedia.org/wiki/Process_architecture)  *is the structural design of general process systems.*
+- [Business object](https://en.wikipedia.org/wiki/Business_object)  *is an entity within a multi-tiered software application that works in conjunction with the data access and business logic layers to transport data.*
+- [Business logic (domain logic)](https://en.wikipedia.org/wiki/Business_logic)  *is the part of the program that encodes the real-world business rules that determine how data can be created, stored, and changed.*
+- [Active record pattern](https://en.wikipedia.org/wiki/Active_record_pattern)  *The interface of an object conforming to this pattern would include functions such as Insert, Update, and Delete, plus properties that correspond more or less directly to the columns in the underlying database table.*
+- [Data access object (DAO)](https://en.wikipedia.org/wiki/Data_access_object)  *is a pattern that provides an abstract interface to some type of database or other persistence mechanism.*
+- [Data transfer object (DTO)](https://en.wikipedia.org/wiki/Data_transfer_object)  *is an object that carries data between processes.*
 
 # Game
 
@@ -376,6 +383,7 @@
 - **[Practical Model-Driven Enterprise. Architecture Design a mature enterprise architecture repository using Sparx Systems Enterprise Architect and ArchiMate® 3.1](https://www.packtpub.com/product/practical-model-driven-enterprise-architecture/9781801076166)** by *Mudar Bahri, Joe Williams* - 412 pages
 - **[Enterprise Systems Architecture. Aligning Business Operating Models to Technology Landscapes](https://link.springer.com/book/10.1007/978-1-4842-8646-3)** by *Daljit Roy Banger* - 291 pages
 - Wikipedia
+   - [Enterprise architecture](https://en.wikipedia.org/wiki/Enterprise_architecture)
    - [Category:Enterprise architecture](https://en.wikipedia.org/wiki/Category:Enterprise_architecture)
    - [Enterprise service bus](https://en.wikipedia.org/wiki/Enterprise_service_bus)
    - [ArchiMate (originally from Architecture-Animate) is an open and independent enterprise architecture modeling language to support the description, analysis and visualization of architecture within and across business domains in an unambiguous way.](https://en.wikipedia.org/wiki/ArchiMate)
