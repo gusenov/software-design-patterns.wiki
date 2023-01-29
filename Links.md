@@ -422,6 +422,7 @@
 # wiki.c2.com
 
 - [Active Object](https://wiki.c2.com/?ActiveObject)
+- [Accidental Complexity](https://wiki.c2.com/?AccidentalComplexity)  *stems from the complex code resulting from ugly designed interfaces of system routines*
 
 # Data transfer object (DTO)
 
