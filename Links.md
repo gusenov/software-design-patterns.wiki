@@ -28,6 +28,7 @@
    - [Mocks Aren't Stubs](https://www.martinfowler.com/articles/mocksArentStubs.html)
    - [Using the Rake Build Language](https://martinfowler.com/articles/rake.html)
    - [The LMAX Architecture](https://martinfowler.com/articles/lmax.html)
+   - [Is Design Dead?](https://www.martinfowler.com/articles/designDead.html)
 - [Refactoring.com](https://refactoring.com/)
    - [Catalog of Refactorings](https://www.refactoring.com/catalog/)
       - [Introduce Parameter Object](https://www.refactoring.com/catalog/introduceParameterObject.html)
