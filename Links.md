@@ -234,6 +234,10 @@
 - [A collection of samples to discuss and showcase different architectural tools and patterns for Android apps](https://github.com/android/architecture-samples)
 - **[Clean Android Architecture. Take a layered approach to writing clean, testable, and decoupled Android applications](https://www.packtpub.com/product/clean-android-architecture/9781803234588)** by *Alexandru Dumbravan* - 366 pages
 
+# iOS
+
+- **[iOS Architecture Patterns. MVC, MVP, MVVM, VIPER, and VIP in Swift](https://link.springer.com/book/10.1007/978-1-4842-9069-9)** by *Raúl Ferrer García* - 397 pages
+
 # Web
 
 - [Learning Patterns, бесплатная книга о дизайн-паттернах для фронтенд-разработки: от паттернов программирования вроде синглтонов до специфичных для фронтенда паттернов вроде виртуального скролла](https://www.patterns.dev/)
