@@ -67,6 +67,7 @@
 - [Architecture Tradeoff Analysis Method Collection](https://resources.sei.cmu.edu/library/asset-view.cfm?assetid=513908)  *a method for evaluating software architectures against quality attribute goals.*
 - [ADTmag/ Object Lifetime Manager: A Complementary Pattern for Controlling Object Creation and Destruction](https://adtmag.com/articles/2000/02/29/object-lifetime-manager-a-complementary-pattern-for-controlling-object-creation-and-destruction.aspx?m=1)
 - [InfoQ.com / A Skeptic’s Guide to Software Architecture Decisions](https://www.infoq.com/articles/architecture-skeptics-guide/)
+- [ByteByteGo](https://www.linkedin.com/company/bytebytego) / [18 Key Design Patterns Every Developer Should Know](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7071371030367272960-Xso-)
 
 # Books
 
