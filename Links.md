@@ -71,6 +71,7 @@
 
 # Books
 
+- **[Get Your Hands Dirty on Clean Architecture](https://reflectoring.io/book/)** by *Tom Hombergs* - 156 pages
 - **[ПАТТЕРНЫ ОБЪЕКТНО-ОРИЕНТИРОВАННОГО ПРОЕКТИРОВАНИЯ](https://www.piter.com/product_by_id/178405484)** by *Э. Гамма, Р. Хелм, Р. Джонсон, Дж. Влиссидес* - 448 страницы
 - **[PATTERNS OF SOFTWARE CONSTRUCTION. HOW TO PREDICTABLY BUILD RESULTS](https://link.springer.com/book/10.1007/978-1-4842-7936-6#about)** by *Stephen Rylander* - 145 pages
 - **Design Patterns in .NET Core 3. Reusable Approaches in C# and F# for Object-Oriented Software Design** by *Dmitri Nesteruk*
