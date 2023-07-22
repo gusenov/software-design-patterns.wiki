@@ -96,6 +96,7 @@
 - **[Essential Skills for the Agile Developer. A Guide to Better Programming and Design](https://www.oreilly.com/library/view/essential-skills-for/9780321700469/)** by *Alan Shalloway, Scott Bain, Ken Pugh, Amir Kolsky* - 272 pages
 - **[Software Architecture for Web Developers. An introductory guide for developers striving to take the first steps toward software architecture or just looking to grow as professionals](https://www.packtpub.com/product/software-architecture-for-web-developers/9781803237916)** by *Mihaela Roxana Ghidersa* - 116 pages
 - **[Software Development, Design and Coding. With Patterns, Debugging, Unit Testing, and Refactoring](https://link.springer.com/book/10.1007/978-1-4842-3153-1)** by *John F. Dooley* - 320 pages
+- **[Software Architect](https://www.wiley.com/en-us/Software+Architect-p-9781119820994)** by *Michael Bell* - 432 pages
 
 # Interface
 
