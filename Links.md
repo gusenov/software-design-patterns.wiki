@@ -390,6 +390,9 @@
 - [**Enterprise Application Architecture with .NET Core. An architectural journey into Microsoft .NET open source platform**](https://www.packtpub.com/product/enterprise-application-architecture-with-net-core/9781786468888) by *Ganesan Senthilvel, Ovais Mehboob Ahmed Khan, Habib Ahmed Qureshi* - 564 pages
 - **[Practical Model-Driven Enterprise. Architecture Design a mature enterprise architecture repository using Sparx Systems Enterprise Architect and ArchiMate® 3.1](https://www.packtpub.com/product/practical-model-driven-enterprise-architecture/9781801076166)** by *Mudar Bahri, Joe Williams* - 412 pages
 - **[Enterprise Systems Architecture. Aligning Business Operating Models to Technology Landscapes](https://link.springer.com/book/10.1007/978-1-4842-8646-3)** by *Daljit Roy Banger* - 291 pages
+- **[Everyday Enterprise Architecture. Sense-making, Strategy, Structures, and Solutions](https://link.springer.com/book/10.1007/978-1-4842-8904-4)** by *Tom Graves* - 221 pages
+- **[The Service-Oriented Enterprise. Learn Enterprise Architecture and Its Viable Services](https://link.springer.com/book/10.1007/978-1-4842-9189-4)** by *Tom Graves* - 233 pages
+- **[Solution Architecture Patterns for Enterprise. A Guide to Building Enterprise Software Systems](https://link.springer.com/book/10.1007/978-1-4842-8948-8)** by *Chanaka Fernando* - 378 pages
 - Wikipedia
    - [Enterprise architecture](https://en.wikipedia.org/wiki/Enterprise_architecture)
    - [Category:Enterprise architecture](https://en.wikipedia.org/wiki/Category:Enterprise_architecture)
