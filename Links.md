@@ -288,6 +288,8 @@
 - [Active record pattern](https://en.wikipedia.org/wiki/Active_record_pattern)  *The interface of an object conforming to this pattern would include functions such as Insert, Update, and Delete, plus properties that correspond more or less directly to the columns in the underlying database table.*
 - [Data access object (DAO)](https://en.wikipedia.org/wiki/Data_access_object)  *is a pattern that provides an abstract interface to some type of database or other persistence mechanism.*
 - [Data transfer object (DTO)](https://en.wikipedia.org/wiki/Data_transfer_object)  *is an object that carries data between processes.*
+- [Non-virtual interface (NVI) pattern](https://en.wikipedia.org/wiki/Non-virtual_interface_pattern)  *controls how methods in a base class are overridden.*
+- [Configuration design](https://en.wikipedia.org/wiki/Configuration_design)  *is a kind of design where a fixed set of predefined components that can be interfaced (connected) in predefined ways is given, and an assembly (i.e. designed artifact) of components selected from this fixed set is sought that satisfies a set of requirements and obeys a set of constraints.*
 
 # Game
 
