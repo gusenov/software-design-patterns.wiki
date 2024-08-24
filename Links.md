@@ -68,6 +68,7 @@
 - [ADTmag/ Object Lifetime Manager: A Complementary Pattern for Controlling Object Creation and Destruction](https://adtmag.com/articles/2000/02/29/object-lifetime-manager-a-complementary-pattern-for-controlling-object-creation-and-destruction.aspx?m=1)
 - [InfoQ.com / A Skeptic’s Guide to Software Architecture Decisions](https://www.infoq.com/articles/architecture-skeptics-guide/)
 - [ByteByteGo](https://www.linkedin.com/company/bytebytego) / [18 Key Design Patterns Every Developer Should Know](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7071371030367272960-Xso-)
+- freeCodeCamp.org / [How to Create Software Architecture Diagrams Using the C4 Model](https://www.freecodecamp.org/news/how-to-create-software-architecture-diagrams-using-the-c4-model/)
 
 # Books
 
