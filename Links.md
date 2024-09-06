@@ -171,6 +171,7 @@
 
 - Wikipedia
    - [Model–view–presenter](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter)
+- DTF / [Уменьшаем хаос в UI: Паттерн MVP](https://dtf.ru/gamedev/2036089-umenshaem-haos-v-ui-pattern-mvp)
 
 # MVVM
 
