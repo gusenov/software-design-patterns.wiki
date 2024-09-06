@@ -316,6 +316,10 @@
 - [Service Oriented Architecture: An Integration Blueprint](https://www.packtpub.com/product/service-oriented-architecture-an-integration-blueprint/9781849681049) by *Guido Schmutz , Peter Welkenbach , Daniel Liebhart* - 240 pages
 - [**SOA Patterns**](https://www.manning.com/books/soa-patterns) by *Arnon Rotem-Gal-Oz* - 296 pages
 
+# Back end
+
+- [Communication Design Patterns for Backend Development](https://www.freecodecamp.org/news/communication-design-patterns-for-backend-development/)  *When you're building an app's back end, you'll need to decide how all the parts will be able to talk to each other.*
+
 # Microservices
 
 - [A pattern language for microservices](https://microservices.io/patterns/index.html)
