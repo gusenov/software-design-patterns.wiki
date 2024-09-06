@@ -518,6 +518,7 @@
 
 # Most popular patterns
 
+- ByteByteGo / [18 Key Design Patterns Every Developer Should Know](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7198568244771725312-ikdO)
 # Behavioral patterns
 
 ## Command	
