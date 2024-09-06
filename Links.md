@@ -70,6 +70,12 @@
 - [ByteByteGo](https://www.linkedin.com/company/bytebytego) / [18 Key Design Patterns Every Developer Should Know](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7071371030367272960-Xso-)
 - freeCodeCamp.org / [How to Create Software Architecture Diagrams Using the C4 Model](https://www.freecodecamp.org/news/how-to-create-software-architecture-diagrams-using-the-c4-model/)
 
+# IF
+
+- [Anti-IF Programming - Less IFs, more power](https://www.antiifprogramming.com/)
+- [Anti-If: The missing patterns](https://code.joejag.com/2016/anti-if-the-missing-patterns.html) by *Joe Wright*
+- Stack Overflow / [design patterns - anti-if campaign](https://stackoverflow.com/questions/1167589/anti-if-campaign)
+
 # Books
 
 - **[Get Your Hands Dirty on Clean Architecture](https://reflectoring.io/book/)** by *Tom Hombergs* - 156 pages
