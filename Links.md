@@ -335,6 +335,10 @@
       - [Designing a microservice-oriented application](https://learn.microsoft.com/en-us/dotnet/architecture/microservices/multi-container-microservice-net-applications/microservice-application-design)
 - ByteByteGo / [A Crash Course on Microservices Design Patterns](https://blog.bytebytego.com/p/a-crash-course-on-microservices-design)
 
+# Serverless
+
+- freeCodeCamp.org / [Serverless Architecture Patterns and Best Practices](https://www.freecodecamp.org/news/serverless-architecture-patterns-and-best-practices/)  *lets you focus on building and deploying code instead of managing servers.*
+
 # Messaging
 
 - Disruptor
