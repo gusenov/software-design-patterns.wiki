@@ -530,6 +530,18 @@
 # Most popular patterns
 
 - ByteByteGo / [18 Key Design Patterns Every Developer Should Know](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7198568244771725312-ikdO)
+
+# Creational patterns
+
+## Builder
+
+- [Functional builders in Java with Jilt](https://glaforge.dev/posts/2024/06/17/functional-builders-in-java-with-jilt/) by *Guillaume Laforge*
+- Schneide Blog / [The algorithm in an algorithm – Builder design pattern](https://schneide.blog/2024/08/14/the-algorithm-in-an-algorithm-builder-design-pattern/)
+
+## Factory
+
+- DEV Community / [🔑 Keyed Services in .NET Core 8: The Death of the Factory Pattern? 🔑](https://dev.to/ahmedshahjr/keyed-services-in-net-core-8-the-death-of-the-factory-pattern-41ff) by *Ahmed Shah*
+
 # Behavioral patterns
 
 ## Command	
