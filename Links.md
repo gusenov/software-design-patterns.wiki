@@ -215,6 +215,7 @@
 - [API Design for C++](https://apibook.com/blog/)
 - [C++ Patterns](https://cpppatterns.com/)
 - [cpp-design-patterns.readthedocs.io](https://cpp-design-patterns.readthedocs.io/en/latest/)
+- CppDepend.com / [Loki: The Premier C++ Library for Mastering Design Patterns - Join Us in Its Modernization!](https://cppdepend.com/blog/loki-the-best-c-library-to-learn-design-patterns-lets-modernize-it/)
 
 # Python
 
