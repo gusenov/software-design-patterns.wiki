@@ -231,6 +231,8 @@
 # Go
 
 - [tmrts/go-patterns: Curated list of Go design patterns, recipes and idioms](https://github.com/tmrts/go-patterns)
+- [Dysfunctional options pattern in Go](https://rednafi.com/go/dysfunctional_options_pattern/) by *Redowan's Reflections*
+   - [Радио-Т Подкаст 919](https://radio-t.com/p/2024/07/20/podcast-919/) / Анти-функциональные опции в Go
 
 # Java
 
