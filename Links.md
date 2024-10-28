@@ -139,6 +139,8 @@
       13. Evolving a Design and Keeping It Clean
 - **[Hands-On Domain-Driven Design with .NET Core. Tackling complexity in the heart of software by putting DDD principles into practice](https://www.packtpub.com/product/hands-on-domain-driven-design-with-net-core/9781788834094)** by *Alexey Zimarev* - 446 pages
 - **[Practical Domain-Driven Design in Enterprise Java. Using Jakarta EE, Eclipse MicroProfile, Spring Boot, and the Axon Framework](https://link.springer.com/book/10.1007/978-1-4842-4543-9)** by *Vijay Nair* - 379 pages
+- [Stop Pretending To Do Domain-Driven Design](https://www.jamesmichaelhickey.com/stop-pretending-domain-driven-design/) by *James Hickey*
+   - [LinkedIn](https://www.linkedin.com/posts/jamesmhickey_stop-pretending-to-do-domain-driven-design-activity-7254557309010391040-f3M0/)
 
 # Idioms
 
