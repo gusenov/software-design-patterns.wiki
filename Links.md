@@ -72,6 +72,9 @@
    - [ByteByteGo](https://www.linkedin.com/company/bytebytego) / [18 Key Design Patterns Every Developer Should Know](https://www.linkedin.com/posts/bytebytego_systemdesign-coding-interviewtips-activity-7071371030367272960-Xso-)
    - [Software Architecture Patterns](https://blog.bytebytego.com/p/software-architecture-patterns)
 - ["Every component in my architecture must serve a purpose and provide a return-on-investment."](https://www.linkedin.com/posts/theburningmonk_aws-serverless-activity-7256228216061808640-thnz/) by *Yan Cui*
+- [The list of architectural metapatterns](https://itnext.io/the-list-of-architectural-metapatterns-ed64d8ba125d) by *Denys Poltorak*
+   - [Ambiguous architectural patterns](https://itnext.io/ambiguous-architectural-patterns-7733c1225422) by *Denys Poltorak*
+   - [Pipelines in architectural patterns](https://itnext.io/pipelines-in-architectural-patterns-908a6bb2975e) by *Denys Poltorak*
 
 # IF
 
