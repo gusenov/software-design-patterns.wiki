@@ -226,6 +226,7 @@
 - [cpp-design-patterns.readthedocs.io](https://cpp-design-patterns.readthedocs.io/en/latest/)
 - CppDepend.com / [Loki: The Premier C++ Library for Mastering Design Patterns - Join Us in Its Modernization!](https://cppdepend.com/blog/loki-the-best-c-library-to-learn-design-patterns-lets-modernize-it/)
 - KDAB / [Pimpl for Small Classes](https://www.kdab.com/pimpl-for-small-classes/)
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html) / [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm) / [Pattern-Oriented Programming with C++](https://www.cs.sjsu.edu/~pearce/modules/lectures/pop/front/front.htm)
 
 # Python
 
@@ -448,6 +449,7 @@
 - [FH Vorarlberg / System Architectures](https://web.archive.org/web/20210506083317/https://homepages.fhv.at/thjo/lecturenotes/sysarch/index.html)
 - Coursera
    - [Шаблоны проектирования](https://www.coursera.org/learn/design-patterns)
+- [Jon Pearce](https://www.cs.sjsu.edu/~pearce/pearce.html) / [Lectures](https://www.cs.sjsu.edu/~pearce/modules/lectures/index.htm) / [Design Patterns](https://www.cs.sjsu.edu/~pearce/modules/lectures/patterns/patterns.html)
 
 # Specification
 
