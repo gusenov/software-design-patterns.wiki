@@ -251,6 +251,12 @@
    - [Disruptor (software)](https://en.wikipedia.org/wiki/Disruptor_(software))
 - [**Core J2EE Patterns: Best Practices and Design Strategies**](https://www.oreilly.com/library/view/core-j2eetm-patterns/0131422464/) by *Dan Malks, Deepak Alur, John Crupi* - 650 pages
 
+# JavaScript
+
+- [Understanding MVC And MVP (For JavaScript And Backbone Developers)](https://addyosmani.com/blog/understanding-mvc-and-mvp-for-javascript-and-backbone-developers/) by AddyOsmani.com
+   - Хабр / [Понимание MVC и MVP (для разработчиков JavaScript и Backbone)](https://habr.com/ru/articles/910074/)
+      - *Прежде чем изучать какие-либо JavaScript-фреймворки, помогающие в структурировании приложений, может быть полезно получить базовое представление об архитектурных шаблонах проектирования.*
+
 # TypeScript
 
 - **[TypeScript 4 Design Patterns and Best Practices. Discover effective techniques and design patterns for every programming task](https://www.packtpub.com/product/typescript-4-design-patterns-and-best-practices/9781800563421)** by *Theo Despoudis* - 350 pages
