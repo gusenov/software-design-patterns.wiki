@@ -75,6 +75,7 @@
 - [The list of architectural metapatterns](https://itnext.io/the-list-of-architectural-metapatterns-ed64d8ba125d) by *Denys Poltorak*
    - [Ambiguous architectural patterns](https://itnext.io/ambiguous-architectural-patterns-7733c1225422) by *Denys Poltorak*
    - [Pipelines in architectural patterns](https://itnext.io/pipelines-in-architectural-patterns-908a6bb2975e) by *Denys Poltorak*
+- Хабр / [Как избежать God Object в Java: несколько способов](https://habr.com/ru/companies/otus/articles/863050/)
 
 # IF
 
