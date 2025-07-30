@@ -543,6 +543,7 @@
 
 # LOLZ
 
+- [Did you hear about screaming architecture?](https://www.linkedin.com/posts/milan-jovanovic_did-you-hear-about-screaming-architecture-activity-7265630471634481152-Sao_/)
 - [Screaming architecture](https://twitter.com/Zhuinden/status/1544178855606378496)
 
 # Diagrams
