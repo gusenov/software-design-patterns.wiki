@@ -76,6 +76,7 @@
    - [Ambiguous architectural patterns](https://itnext.io/ambiguous-architectural-patterns-7733c1225422) by *Denys Poltorak*
    - [Pipelines in architectural patterns](https://itnext.io/pipelines-in-architectural-patterns-908a6bb2975e) by *Denys Poltorak*
 - Хабр / [Как избежать God Object в Java: несколько способов](https://habr.com/ru/companies/otus/articles/863050/)
+- Хабр / [Пулы объектов в C#: примеры, устройство и производительность](https://habr.com/ru/articles/864902/)
 
 # IF
 
