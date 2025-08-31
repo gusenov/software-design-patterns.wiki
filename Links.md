@@ -78,6 +78,7 @@
 - Хабр / [Как избежать God Object в Java: несколько способов](https://habr.com/ru/companies/otus/articles/863050/)
 - Хабр / [Пулы объектов в C#: примеры, устройство и производительность](https://habr.com/ru/articles/864902/)
 - Quora / [As a software engineer, what is the most complex architecture you've seen?](https://www.quora.com/As-a-software-engineer-what-is-the-most-complex-architecture-youve-seen)
+- [Top 5 Software Architectural Patterns](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7346923744243728385-CXzT/) by *Alex Xu*
 
 # IF
 
