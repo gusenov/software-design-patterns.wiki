@@ -77,6 +77,7 @@
    - [Pipelines in architectural patterns](https://itnext.io/pipelines-in-architectural-patterns-908a6bb2975e) by *Denys Poltorak*
 - Хабр / [Как избежать God Object в Java: несколько способов](https://habr.com/ru/companies/otus/articles/863050/)
 - Хабр / [Пулы объектов в C#: примеры, устройство и производительность](https://habr.com/ru/articles/864902/)
+- Quora / [As a software engineer, what is the most complex architecture you've seen?](https://www.quora.com/As-a-software-engineer-what-is-the-most-complex-architecture-youve-seen)
 
 # IF
 
