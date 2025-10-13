@@ -171,6 +171,8 @@
 - [IoC Tutorial](https://www.tutorialsteacher.com/ioc)
 - [Dependency injection by managing the creation of components and their dependencies in the right order](https://github.com/ybainier/Hypodermic/wiki/Getting-started)
 - [Inversion of Control Containers and the Dependency Injection pattern](https://martinfowler.com/articles/injection.html)
+- Хабр
+   - [IoC, DI, IoC-контейнер — Просто о простом](https://habr.com/ru/articles/131993/)
 
 # MVC
 
