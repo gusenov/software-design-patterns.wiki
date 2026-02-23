@@ -82,6 +82,12 @@
 - Quora / [As a software engineer, what is the most complex architecture you've seen?](https://www.quora.com/As-a-software-engineer-what-is-the-most-complex-architecture-youve-seen)
 - [Top 5 Software Architectural Patterns](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7346923744243728385-CXzT/) by *Alex Xu*
 
+# Curriculum, roadmaps
+
+- roadmap.sh
+   - [software-architect](https://roadmap.sh/software-architect)
+   - [software-design-architecture](https://roadmap.sh/software-design-architecture)
+
 # IF
 
 - [Anti-IF Programming - Less IFs, more power](https://www.antiifprogramming.com/)
