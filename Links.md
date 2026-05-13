@@ -81,6 +81,9 @@
 - Хабр / [Пулы объектов в C#: примеры, устройство и производительность](https://habr.com/ru/articles/864902/)
 - Quora / [As a software engineer, what is the most complex architecture you've seen?](https://www.quora.com/As-a-software-engineer-what-is-the-most-complex-architecture-youve-seen)
 - [Top 5 Software Architectural Patterns](https://www.linkedin.com/posts/alexxubyte_systemdesign-coding-interviewtips-activity-7346923744243728385-CXzT/) by *Alex Xu*
+- YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries)
+   - [Popular Software Architectures](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMEIcV32mlOu-zVAAMvLPfUP)
+   - [System Design and Architecture](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMFvX88T5xH93NqBALI7TENz)
 
 # Curriculum, roadmaps
 
