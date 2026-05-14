@@ -84,6 +84,13 @@
 - YouTube / [@SoftwareDeveloperDiaries](https://www.youtube.com/@SoftwareDeveloperDiaries)
    - [Popular Software Architectures](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMEIcV32mlOu-zVAAMvLPfUP)
    - [System Design and Architecture](https://www.youtube.com/playlist?list=PL5Lsd0YA4OMFvX88T5xH93NqBALI7TENz)
+- [Migrating from Legacy Code Base to Modern Architecture: A White Paper](https://blogs.solvedhq.co.uk/migrating-from-legacy-code-base-to-modern-architecture-a-white-paper-5dec58afe4c8) by *Omer Arshad*
+- [AWS Prescriptive Guidance](https://aws.amazon.com/prescriptive-guidance/)
+   - [Cloud design patterns, architectures, and implementations](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/)
+      - [Transactional outbox pattern](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/transactional-outbox.html)
+- [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
+   - [Modular Monolith Architecture](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGvOGMF2tIHEkPKf7_5tXwr4)
+   - [Design Patterns](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGsQUN89adlTUFtmT1q6-YW3)
 
 # Curriculum, roadmaps
 
@@ -337,6 +344,8 @@
 - [Data transfer object (DTO)](https://en.wikipedia.org/wiki/Data_transfer_object)  *is an object that carries data between processes.*
 - [Non-virtual interface (NVI) pattern](https://en.wikipedia.org/wiki/Non-virtual_interface_pattern)  *controls how methods in a base class are overridden.*
 - [Configuration design](https://en.wikipedia.org/wiki/Configuration_design)  *is a kind of design where a fixed set of predefined components that can be interfaced (connected) in predefined ways is given, and an assembly (i.e. designed artifact) of components selected from this fixed set is sought that satisfies a set of requirements and obeys a set of constraints.*
+- [Inbox and outbox pattern](https://en.wikipedia.org/wiki/Inbox_and_outbox_pattern)  *used by applications to persist data (usually in a database) to be used for operations with guaranteed delivery.*
+   - [Шаблоны проектирования Inbox и outbox](https://ru.wikipedia.org/wiki/%D0%A8%D0%B0%D0%B1%D0%BB%D0%BE%D0%BD%D1%8B_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_Inbox_%D0%B8_outbox)
 
 # Game
 
