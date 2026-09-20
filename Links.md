@@ -93,6 +93,8 @@
 - [Milan Jovanović](https://www.youtube.com/@MilanJovanovicTech)
    - [Modular Monolith Architecture](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGvOGMF2tIHEkPKf7_5tXwr4)
    - [Design Patterns](https://www.youtube.com/playlist?list=PLYpjLpq5ZDGsQUN89adlTUFtmT1q6-YW3)
+- reddit
+   - r/softwarearchitecture / [Top-down vs bottom-up design](https://www.reddit.com/r/softwarearchitecture/comments/gy2j8v/topdown_vs_bottomup_design/)
 
 # Curriculum, roadmaps
 
